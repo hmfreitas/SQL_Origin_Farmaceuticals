@@ -59,7 +59,7 @@ CREATE TABLE produtos (
     principio_ativo VARCHAR(150) NOT NULL,
     categoria       VARCHAR(50) NOT NULL,
     apresentacao    VARCHAR(60) NOT NULL,
-    custo_unitario  NUMERIC(10, 2) NOT NULL CHECK (custo_unitario >= 0), -- check para que custo não seja negativo ATENÇÃO! No mercado fincanceiro há compras bonificadas de pedido, aonde custo pode ser zero. 
+    custo_unitario  NUMERIC(10, 2) NOT NULL CHECK (custo_unitario >= 0), -- check para que custo não seja negativo ATENÇÃO! No mercado farmaceutico há compras bonificadas de pedido, aonde custo pode ser zero. 
     preco_unitario  NUMERIC(10, 2) NOT NULL CHECK (preco_unitario > 0) -- preco_unitário é apenas o preço de referência, NÃO É O PREÇO efetivo da venda, veremos mais a frente no projeto na tabela itens_venda.
 );
 
