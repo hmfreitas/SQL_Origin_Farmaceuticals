@@ -1,0 +1,31 @@
+id_produto,registro_anvisa,nome_produto,principio_ativo,categoria,apresentacao,custo_unitario,preco_unitario
+1,143159201880,Amoxicilina 500mg,Amoxicilina Tri-hidratada,Antibiótico,Caixa c/ 21 cápsulas,14.50,26.90
+2,129279317208,Azitromicina 500mg,Azitromicina Di-hidratada,Antibiótico,Caixa c/ 5 comprimidos,12.00,24.50
+3,148899317723,Ceftriaxona Sódica 1g,Ceftriaxona Sódica,Antibiótico,Caixa c/ 50 frascos-ampola,185.00,320.00
+4,132583504482,Meropenem 1g IV,Meropenem Tri-hidratado,Antibiótico,Caixa c/ 10 frascos-ampola,210.00,385.00
+5,126469837897,"Piperacilina + Tazobactam 4,5g",Piperacilina Sódica + Tazobactam,Antibiótico,Caixa c/ 10 frascos-ampola,195.00,340.00
+6,186891009713,Dipirona Monoidratada 500mg/mL,Dipirona Monoidratada,Analgésico,Caixa c/ 100 ampolas 2mL,68.00,118.00
+7,153109005119,Paracetamol 750mg,Paracetamol,Analgésico,Caixa c/ 200 comprimidos,22.00,42.00
+8,118326947999,Cloridrato de Tramadol 50mg/mL,Cloridrato de Tramadol,Analgésico,Caixa c/ 50 ampolas 2mL,75.00,145.00
+9,150384923159,Sulfato de Morfina 10mg/mL,Sulfato de Morfina,Analgésico,Caixa c/ 50 ampolas 1mL,110.00,215.00
+10,139462290187,Ibuprofeno 600mg,Ibuprofeno,Anti-inflamatório,Caixa c/ 30 comprimidos,9.80,19.50
+11,179622133878,Cetoprofeno 100mg IV,Cetoprofeno,Anti-inflamatório,Caixa c/ 50 frascos-ampola,130.00,235.00
+12,187273060231,Diclofenaco Sódico 75mg/3mL,Diclofenaco Sódico,Anti-inflamatório,Caixa c/ 50 ampolas 3mL,45.00,88.00
+13,177873705371,Losartana Potássica 50mg,Losartana Potássica,Cardiovascular,Caixa c/ 30 comprimidos,4.50,11.90
+14,186457932316,Atorvastatina Cálcica 20mg,Atorvastatina Cálcica,Cardiovascular,Caixa c/ 30 comprimidos,11.20,26.40
+15,188354295830,"Enoxaparina Sódica 40mg/0,4mL",Enoxaparina Sódica,Cardiovascular,Caixa c/ 10 seringas preenchidas,165.00,298.00
+16,151077537787,Clopidogrel 75mg,Bissulfato de Clopidogrel,Cardiovascular,Caixa c/ 28 comprimidos,18.00,39.90
+17,161188177629,Omeprazol Sódico 40mg IV,Omeprazol Sódico,Gastroprotetor,Caixa c/ 50 frascos-ampola,142.00,260.00
+18,173972982353,Pantoprazol 40mg,Pantoprazol Sódico Sesqui-hidratado,Gastroprotetor,Caixa c/ 28 comprimidos,16.50,34.00
+19,136812049446,Ondansetrona 4mg/2mL,Cloridrato de Ondansetrona,Gastroprotetor,Caixa c/ 50 ampolas 2mL,62.00,125.00
+20,103444770702,Cloridrato de Metformina 850mg,Cloridrato de Metformina,Antidiabético,Caixa c/ 30 comprimidos,5.20,12.80
+21,136081117172,Insulina Glargina 100UI/mL,Insulina Glargina,Antidiabético,Caixa c/ 5 canetas 3mL,148.00,275.00
+22,109644750169,Empagliflozina 25mg,Empagliflozina,Antidiabético,Caixa c/ 30 comprimidos,95.00,189.00
+23,105146413172,Dexametasona 4mg/mL,Fosfato Dissódico de Dexametasona,Corticosteroide,"Caixa c/ 50 ampolas 2,5mL",54.00,105.00
+24,184234899385,Hidrocortisona 500mg,Succinato Sódico de Hidrocortisona,Corticosteroide,Caixa c/ 50 frascos-ampola,178.00,315.00
+25,179534510652,Propofol 10mg/mL,Propofol,Anestésico,Caixa c/ 5 frascos 20mL,88.00,172.00
+26,121678744348,Midazolam 5mg/mL,Cloridrato de Midazolam,Anestésico,Caixa c/ 50 ampolas 3mL,115.00,228.00
+27,177497669294,"Paclitaxel 100mg/16,7mL",Paclitaxel,Oncológico,"Frasco-ampola 16,7mL",320.00,640.00
+28,115452588774,Carboplatina 450mg/45mL,Carboplatina,Oncológico,Frasco-ampola 45mL,280.00,565.00
+29,170626804533,Trastuzumabe 440mg,Trastuzumabe,Oncológico,Frasco-ampola + diluente,1450.00,2790.00
+30,167358651984,"Adalimumabe 40mg/0,4mL",Adalimumabe,Imunobiológico,Caixa c/ 2 seringas preenchidas,1180.00,2290.00

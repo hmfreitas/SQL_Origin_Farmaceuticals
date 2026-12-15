@@ -1,0 +1,427 @@
+id_endereco,id_cliente,tipo_endereco,logradouro,bairro,cidade,uf,cep
+1,1,Matriz,"Av. Dom Pedro II, 2459",Asa Sul,Londrina,PR,86843890
+2,2,Matriz,"Av. Dom Pedro II, 995",Meireles,Niterói,RJ,24589593
+3,3,Matriz,"Rua São José, 1721",Moinhos de Vento,Goiânia,GO,74033875
+4,3,Filial,"Av. Beira Mar, 889",Distrito Industrial,Cuiabá,MT,78910201
+5,4,Sede Administrativa,"Av. Dom Pedro II, 490",Centro,Brasília,DF,70779794
+6,5,Matriz,"Av. Sete de Setembro, 3140",Jardim América,Cuiabá,MT,78449323
+7,5,Filial,"Av. Independência, 1115",Batel,Cuiabá,MT,78612353
+8,6,Sede Administrativa,"Rua das Palmeiras, 647",Boa Viagem,Curitiba,PR,80550916
+9,7,Matriz,"Rod. BR-116, Km 98, 122",Bela Vista,Porto Alegre,RS,90701432
+10,7,Filial,"Av. Beira Mar, 2018",Distrito Industrial,Maringá,PR,87963229
+11,7,Centro de Distribuição,"Rua Voluntários da Pátria, 376",Boa Viagem,Joinville,SC,89399898
+12,8,Sede Administrativa,"Av. Afonso Pena, 2674",Tijuca,Florianópolis,SC,88086345
+13,9,Sede Administrativa,"Av. Dom Pedro II, 360",Vila Nova,Porto Alegre,RS,90076806
+14,10,Matriz,"Av. Sete de Setembro, 2424",Funcionários,João Pessoa,PB,58636030
+15,11,Matriz,"Rua Marechal Deodoro, 2491",Meireles,Natal,RN,59995586
+16,12,Matriz,"Av. Getúlio Vargas, 495",Moinhos de Vento,Manaus,AM,69483671
+17,13,Matriz,"Rua XV de Novembro, 1635",Boa Viagem,Maringá,PR,87509462
+18,14,Matriz,"Av. Dom Pedro II, 3981",Asa Sul,Cuiabá,MT,78466991
+19,15,Matriz,"Av. Brasil, 3368",Trindade,Ribeirão Preto,SP,14223095
+20,15,Filial,"Av. Independência, 4471",Botafogo,São Paulo,SP,01685672
+21,16,Sede Administrativa,"Av. Getúlio Vargas, 4261",Água Verde,Santos,SP,11467896
+22,16,Almoxarifado Central,"Av. Getúlio Vargas, 1247",Botafogo,Ribeirão Preto,SP,14984796
+23,17,Matriz,"Av. Paulista, 2704",Bela Vista,São Paulo,SP,01737920
+24,17,Filial,"Av. Independência, 2207",Trindade,Uberlândia,MG,38570792
+25,18,Matriz,"Av. Brasil, 4161",Água Verde,Rio de Janeiro,RJ,20461267
+26,18,Filial,"Rua Voluntários da Pátria, 681",Tijuca,Ribeirão Preto,SP,14674734
+27,19,Matriz,"Rua Coronel Dulcídio, 233",Moema,Joinville,SC,89045240
+28,20,Matriz,"Av. Getúlio Vargas, 1847",Setor Bueno,Goiânia,GO,74630025
+29,20,Filial,"Av. Getúlio Vargas, 4234",Savassi,Goiânia,GO,74175868
+30,21,Sede Administrativa,"Rua Marechal Deodoro, 838",Batel,Sorocaba,SP,18498985
+31,21,Almoxarifado Central,"Av. Paulista, 4403",Tijuca,Vitória,ES,29788930
+32,22,Matriz,"Rod. BR-116, Km 98, 1954",Vila Nova,Uberlândia,MG,38297026
+33,23,Matriz,"Av. Independência, 2190",Moinhos de Vento,Brasília,DF,70444136
+34,24,Matriz,"Rua São José, 2870",Pituba,Cuiabá,MT,78771523
+35,25,Matriz,"Av. Independência, 1866",Meireles,Manaus,AM,69083927
+36,26,Matriz,"Av. Paulista, 4232",Tijuca,Fortaleza,CE,60732377
+37,27,Matriz,"Rua XV de Novembro, 788",Moinhos de Vento,Porto Alegre,RS,90298313
+38,28,Sede Administrativa,"Rua Coronel Dulcídio, 4197",Bela Vista,Brasília,DF,70585766
+39,29,Matriz,"Rua Voluntários da Pátria, 1933",Boa Viagem,Ribeirão Preto,SP,14432459
+40,30,Sede Administrativa,"Rua das Palmeiras, 1840",Trindade,Vitória,ES,29282146
+41,31,Matriz,"Rod. BR-116, Km 98, 104",Moinhos de Vento,Fortaleza,CE,60044316
+42,31,Filial,"Rua das Palmeiras, 2633",Botafogo,Natal,RN,59941748
+43,32,Sede Administrativa,"Av. Beira Mar, 2635",Centro,Palmas,TO,77012394
+44,32,Almoxarifado Central,"Av. Afonso Pena, 3158",Trindade,Palmas,TO,77105641
+45,33,Matriz,"Rua das Palmeiras, 3040",Pituba,Cuiabá,MT,78293212
+46,34,Matriz,"Av. Dom Pedro II, 4036",Funcionários,Goiânia,GO,74263165
+47,35,Matriz,"Rua das Palmeiras, 2161",Meireles,Goiânia,GO,74020798
+48,36,Matriz,"Av. Presidente Vargas, 634",Vila Nova,Santos,SP,11169868
+49,37,Matriz,"Rua Voluntários da Pátria, 2111",Vila Nova,Sorocaba,SP,18220800
+50,38,Matriz,"Av. Presidente Vargas, 2584",Moema,Florianópolis,SC,88259414
+51,39,Sede Administrativa,"Av. Beira Mar, 1156",Moinhos de Vento,Belo Horizonte,MG,30185636
+52,39,Almoxarifado Central,"Av. Beira Mar, 3613",Tijuca,Vitória,ES,29670864
+53,39,Unidade de Entrega,"Rua São José, 2894",Botafogo,Uberlândia,MG,38565883
+54,40,Matriz,"Av. Brasil, 4079",Botafogo,Maringá,PR,87314164
+55,41,Matriz,"Rua Voluntários da Pátria, 2204",Vila Nova,Niterói,RJ,24442750
+56,41,Filial,"Av. Independência, 2382",Moinhos de Vento,Sorocaba,SP,18848097
+57,42,Matriz,"Av. Sete de Setembro, 2361",Savassi,Caxias do Sul,RS,95131113
+58,43,Sede Administrativa,"Av. Paulista, 2755",Vila Nova,Fortaleza,CE,60884522
+59,43,Almoxarifado Central,"Av. Paulista, 2233",Pituba,Recife,PE,50074852
+60,44,Matriz,"Rua São José, 2696",Batel,Porto Alegre,RS,90659726
+61,45,Sede Administrativa,"Av. Getúlio Vargas, 2311",Trindade,Fortaleza,CE,60125461
+62,46,Matriz,"Av. Dom Pedro II, 541",Jardim América,São Paulo,SP,01372787
+63,47,Matriz,"Rod. BR-116, Km 98, 1604",Trindade,Recife,PE,50195692
+64,48,Matriz,"Av. Presidente Vargas, 1569",Centro,Sorocaba,SP,18649838
+65,49,Sede Administrativa,"Rua Marechal Deodoro, 1513",Jardim América,Natal,RN,59211895
+66,50,Matriz,"Av. Afonso Pena, 4075",Vila Nova,Caxias do Sul,RS,95490795
+67,51,Sede Administrativa,"Rua XV de Novembro, 2539",Vila Nova,Londrina,PR,86990488
+68,52,Matriz,"Rua das Palmeiras, 3807",Setor Bueno,Vitória,ES,29925708
+69,52,Filial,"Av. Getúlio Vargas, 1527",Moinhos de Vento,Campinas,SP,13421063
+70,53,Matriz,"Av. Beira Mar, 3715",Pituba,Salvador,BA,40000205
+71,54,Sede Administrativa,"Rua Marechal Deodoro, 822",Jardim América,Ribeirão Preto,SP,14482732
+72,54,Almoxarifado Central,"Rua Marechal Deodoro, 1183",Savassi,Rio de Janeiro,RJ,20384914
+73,55,Sede Administrativa,"Rua São José, 356",Trindade,São Paulo,SP,01400080
+74,56,Matriz,"Rua Voluntários da Pátria, 1304",Jardim América,Londrina,PR,86706357
+75,57,Sede Administrativa,"Rod. BR-116, Km 98, 453",Moinhos de Vento,Rio de Janeiro,RJ,20418582
+76,58,Matriz,"Rua XV de Novembro, 2231",Setor Bueno,Rio de Janeiro,RJ,20339121
+77,59,Sede Administrativa,"Av. Getúlio Vargas, 2914",Distrito Industrial,Goiânia,GO,74861493
+78,59,Almoxarifado Central,"Rua Marechal Deodoro, 3658",Jardim América,Campo Grande,MS,79969107
+79,60,Sede Administrativa,"Rua São José, 162",Boa Viagem,Caxias do Sul,RS,95727497
+80,60,Almoxarifado Central,"Av. Sete de Setembro, 2549",Asa Sul,Caxias do Sul,RS,95494078
+81,61,Matriz,"Av. Independência, 484",Asa Sul,Caxias do Sul,RS,95686563
+82,62,Sede Administrativa,"Av. Beira Mar, 226",Jardim América,Maringá,PR,87259409
+83,63,Sede Administrativa,"Av. Paulista, 2160",Pituba,Ribeirão Preto,SP,14933654
+84,64,Sede Administrativa,"Rua Marechal Deodoro, 3543",Funcionários,Curitiba,PR,80953926
+85,65,Matriz,"Av. Sete de Setembro, 1558",Boa Viagem,Belo Horizonte,MG,30880303
+86,66,Sede Administrativa,"Av. Getúlio Vargas, 264",Distrito Industrial,Fortaleza,CE,60646915
+87,67,Matriz,"Rua das Palmeiras, 1557",Pituba,Goiânia,GO,74515318
+88,67,Filial,"Rua Marechal Deodoro, 1391",Pinheiros,Campo Grande,MS,79237264
+89,68,Matriz,"Rua Coronel Dulcídio, 3366",Jardim América,Natal,RN,59637460
+90,68,Filial,"Av. Dom Pedro II, 3278",Distrito Industrial,Natal,RN,59984758
+91,69,Sede Administrativa,"Rua São José, 2392",Asa Sul,Cuiabá,MT,78174573
+92,70,Matriz,"Av. Beira Mar, 1704",Asa Sul,Cuiabá,MT,78094560
+93,71,Matriz,"Av. Getúlio Vargas, 3152",Moinhos de Vento,Recife,PE,50399095
+94,71,Filial,"Av. Getúlio Vargas, 2795",Trindade,Salvador,BA,40913629
+95,72,Sede Administrativa,"Av. Independência, 150",Asa Sul,Joinville,SC,89521800
+96,73,Sede Administrativa,"Av. Brasil, 2054",Moinhos de Vento,Brasília,DF,70291622
+97,74,Matriz,"Av. Getúlio Vargas, 1371",Funcionários,Brasília,DF,70640774
+98,75,Sede Administrativa,"Rua XV de Novembro, 2448",Botafogo,Recife,PE,50141081
+99,75,Almoxarifado Central,"Av. Independência, 2746",Tijuca,Salvador,BA,40433856
+100,76,Matriz,"Rua das Palmeiras, 1112",Distrito Industrial,Recife,PE,50589964
+101,77,Matriz,"Av. Sete de Setembro, 1748",Distrito Industrial,Fortaleza,CE,60434773
+102,78,Matriz,"Av. Brasil, 1488",Pinheiros,Sorocaba,SP,18346569
+103,79,Sede Administrativa,"Rua São José, 2634",Moinhos de Vento,Salvador,BA,40561916
+104,79,Almoxarifado Central,"Av. Afonso Pena, 2767",Meireles,Salvador,BA,40069429
+105,80,Sede Administrativa,"Rua Voluntários da Pátria, 3094",Asa Sul,Campinas,SP,13869749
+106,81,Sede Administrativa,"Rua Marechal Deodoro, 1608",Boa Viagem,Caxias do Sul,RS,95968503
+107,81,Almoxarifado Central,"Rua São José, 2731",Água Verde,Florianópolis,SC,88806859
+108,82,Sede Administrativa,"Av. Paulista, 894",Tijuca,Belém,PA,66803398
+109,83,Sede Administrativa,"Av. Sete de Setembro, 1742",Moinhos de Vento,Ribeirão Preto,SP,14367335
+110,84,Matriz,"Av. Brasil, 3906",Jardim América,Campinas,SP,13111072
+111,85,Matriz,"Rua XV de Novembro, 3886",Bela Vista,Maringá,PR,87477714
+112,86,Matriz,"Av. Getúlio Vargas, 2362",Meireles,Campo Grande,MS,79633801
+113,87,Matriz,"Av. Presidente Vargas, 591",Boa Viagem,Vitória,ES,29218353
+114,87,Filial,"Rua Coronel Dulcídio, 3616",Trindade,Vitória,ES,29825571
+115,87,Centro de Distribuição,"Rua Voluntários da Pátria, 1467",Vila Nova,Rio de Janeiro,RJ,20775282
+116,88,Sede Administrativa,"Av. Sete de Setembro, 3154",Boa Viagem,Goiânia,GO,74518306
+117,89,Matriz,"Rua Coronel Dulcídio, 2870",Vila Nova,Londrina,PR,86611033
+118,89,Filial,"Av. Presidente Vargas, 1094",Funcionários,Curitiba,PR,80065442
+119,90,Matriz,"Av. Presidente Vargas, 3376",Pituba,Brasília,DF,70456329
+120,91,Matriz,"Rua XV de Novembro, 178",Água Verde,Salvador,BA,40756379
+121,92,Sede Administrativa,"Av. Beira Mar, 4223",Setor Bueno,Salvador,BA,40578866
+122,93,Sede Administrativa,"Rua das Palmeiras, 324",Jardim América,Rio de Janeiro,RJ,20595748
+123,93,Almoxarifado Central,"Rua das Palmeiras, 977",Trindade,Belo Horizonte,MG,30504923
+124,94,Sede Administrativa,"Av. Brasil, 3890",Asa Sul,Maringá,PR,87537566
+125,95,Sede Administrativa,"Rua São José, 273",Funcionários,Goiânia,GO,74508307
+126,96,Matriz,"Rua Marechal Deodoro, 3708",Meireles,Vitória,ES,29847082
+127,97,Matriz,"Rua Coronel Dulcídio, 3188",Moema,João Pessoa,PB,58692759
+128,97,Filial,"Av. Getúlio Vargas, 1777",Trindade,Natal,RN,59770033
+129,98,Sede Administrativa,"Av. Presidente Vargas, 3937",Savassi,Londrina,PR,86152200
+130,99,Matriz,"Av. Sete de Setembro, 2141",Trindade,Niterói,RJ,24410154
+131,100,Matriz,"Av. Beira Mar, 2929",Moema,Salvador,BA,40760480
+132,101,Matriz,"Av. Beira Mar, 670",Asa Sul,Caxias do Sul,RS,95967516
+133,102,Sede Administrativa,"Av. Independência, 1507",Asa Sul,Natal,RN,59072769
+134,102,Almoxarifado Central,"Av. Afonso Pena, 3266",Batel,Natal,RN,59676838
+135,102,Unidade de Entrega,"Av. Sete de Setembro, 1228",Moinhos de Vento,Natal,RN,59806048
+136,103,Matriz,"Av. Brasil, 359",Pituba,Cuiabá,MT,78279378
+137,104,Matriz,"Rua São José, 3331",Jardim América,Sorocaba,SP,18662985
+138,105,Sede Administrativa,"Av. Afonso Pena, 2498",Pituba,Campo Grande,MS,79940007
+139,105,Almoxarifado Central,"Rua das Palmeiras, 4035",Vila Nova,Brasília,DF,70928214
+140,105,Unidade de Entrega,"Av. Afonso Pena, 1196",Jardim América,Campo Grande,MS,79202472
+141,106,Matriz,"Av. Beira Mar, 4445",Água Verde,Goiânia,GO,74777048
+142,107,Matriz,"Rua São José, 847",Asa Sul,Maringá,PR,87640916
+143,108,Matriz,"Av. Presidente Vargas, 2706",Bela Vista,Goiânia,GO,74717318
+144,108,Filial,"Av. Dom Pedro II, 1796",Jardim América,Goiânia,GO,74621894
+145,109,Matriz,"Rod. BR-116, Km 98, 711",Centro,Maringá,PR,87007574
+146,110,Matriz,"Av. Paulista, 1524",Botafogo,Maringá,PR,87641780
+147,110,Filial,"Rua São José, 2899",Setor Bueno,Curitiba,PR,80004792
+148,110,Centro de Distribuição,"Rua Voluntários da Pátria, 1622",Bela Vista,Joinville,SC,89555953
+149,111,Sede Administrativa,"Av. Paulista, 492",Meireles,Cuiabá,MT,78298911
+150,112,Matriz,"Rua Voluntários da Pátria, 3693",Trindade,Campinas,SP,13607924
+151,113,Matriz,"Rod. BR-116, Km 98, 495",Setor Bueno,Caxias do Sul,RS,95151981
+152,114,Matriz,"Av. Paulista, 2348",Água Verde,Cuiabá,MT,78116506
+153,115,Sede Administrativa,"Rua Voluntários da Pátria, 2080",Boa Viagem,Belo Horizonte,MG,30455342
+154,115,Almoxarifado Central,"Rua Voluntários da Pátria, 1270",Trindade,Vitória,ES,29941885
+155,116,Matriz,"Av. Brasil, 3381",Pinheiros,Londrina,PR,86139158
+156,117,Matriz,"Av. Brasil, 629",Pituba,São Paulo,SP,01936833
+157,117,Filial,"Av. Paulista, 2479",Setor Bueno,Rio de Janeiro,RJ,20789460
+158,118,Matriz,"Av. Afonso Pena, 1183",Boa Viagem,Cuiabá,MT,78250224
+159,119,Matriz,"Rua Coronel Dulcídio, 2320",Jardim América,Campo Grande,MS,79066447
+160,120,Matriz,"Av. Getúlio Vargas, 2412",Vila Nova,Belo Horizonte,MG,30114677
+161,121,Matriz,"Av. Dom Pedro II, 3422",Trindade,Florianópolis,SC,88359443
+162,121,Filial,"Av. Dom Pedro II, 4032",Trindade,Porto Alegre,RS,90698199
+163,122,Sede Administrativa,"Rua São José, 1543",Batel,Belém,PA,66880103
+164,122,Almoxarifado Central,"Rua Marechal Deodoro, 1370",Moema,Palmas,TO,77122596
+165,123,Matriz,"Av. Getúlio Vargas, 4421",Funcionários,Sorocaba,SP,18127391
+166,124,Sede Administrativa,"Av. Sete de Setembro, 3973",Jardim América,Rio de Janeiro,RJ,20146195
+167,125,Sede Administrativa,"Rua Voluntários da Pátria, 2326",Pinheiros,Florianópolis,SC,88023643
+168,126,Matriz,"Rua das Palmeiras, 3306",Água Verde,Manaus,AM,69750742
+169,126,Filial,"Rua das Palmeiras, 3213",Meireles,Manaus,AM,69012782
+170,127,Matriz,"Rua Coronel Dulcídio, 3443",Água Verde,Santos,SP,11876097
+171,127,Filial,"Rua XV de Novembro, 1226",Pinheiros,Vitória,ES,29317960
+172,128,Matriz,"Rua Marechal Deodoro, 1682",Batel,Manaus,AM,69872712
+173,128,Filial,"Rua São José, 4068",Jardim América,Manaus,AM,69862767
+174,129,Sede Administrativa,"Rua São José, 3467",Batel,Belém,PA,66515780
+175,130,Sede Administrativa,"Rod. BR-116, Km 98, 1029",Meireles,Campo Grande,MS,79537422
+176,130,Almoxarifado Central,"Av. Independência, 1384",Trindade,Brasília,DF,70061352
+177,131,Matriz,"Av. Getúlio Vargas, 824",Distrito Industrial,Belo Horizonte,MG,30789188
+178,132,Matriz,"Rua Coronel Dulcídio, 2837",Batel,Sorocaba,SP,18107392
+179,132,Filial,"Rua Marechal Deodoro, 4173",Moema,Sorocaba,SP,18871968
+180,133,Matriz,"Av. Dom Pedro II, 1460",Funcionários,Palmas,TO,77030156
+181,133,Filial,"Av. Sete de Setembro, 1871",Água Verde,Palmas,TO,77898435
+182,134,Sede Administrativa,"Rua São José, 134",Bela Vista,Recife,PE,50820375
+183,135,Matriz,"Rua XV de Novembro, 861",Trindade,Cuiabá,MT,78800319
+184,136,Matriz,"Rod. BR-116, Km 98, 3052",Trindade,Caxias do Sul,RS,95194118
+185,136,Filial,"Av. Sete de Setembro, 1531",Meireles,Florianópolis,SC,88398055
+186,137,Matriz,"Av. Paulista, 723",Boa Viagem,Vitória,ES,29517695
+187,138,Matriz,"Av. Presidente Vargas, 3638",Tijuca,Ribeirão Preto,SP,14690537
+188,138,Filial,"Av. Sete de Setembro, 1224",Pituba,Campinas,SP,13420085
+189,139,Sede Administrativa,"Av. Independência, 2286",Pituba,Florianópolis,SC,88373395
+190,139,Almoxarifado Central,"Av. Presidente Vargas, 4019",Tijuca,Florianópolis,SC,88292438
+191,140,Matriz,"Av. Brasil, 1517",Pituba,Belo Horizonte,MG,30633952
+192,141,Sede Administrativa,"Rod. BR-116, Km 98, 4185",Savassi,Joinville,SC,89568787
+193,141,Almoxarifado Central,"Av. Brasil, 308",Setor Bueno,Maringá,PR,87922878
+194,142,Sede Administrativa,"Rua Marechal Deodoro, 2609",Pituba,Rio de Janeiro,RJ,20511133
+195,143,Sede Administrativa,"Rua São José, 2675",Jardim América,Goiânia,GO,74029514
+196,143,Almoxarifado Central,"Rua Marechal Deodoro, 3051",Meireles,Brasília,DF,70848878
+197,144,Sede Administrativa,"Av. Paulista, 3825",Setor Bueno,Curitiba,PR,80595642
+198,145,Matriz,"Av. Sete de Setembro, 1736",Boa Viagem,Niterói,RJ,24520860
+199,145,Filial,"Av. Dom Pedro II, 1415",Distrito Industrial,Uberlândia,MG,38314070
+200,146,Matriz,"Rua XV de Novembro, 826",Trindade,Niterói,RJ,24353200
+201,147,Matriz,"Av. Getúlio Vargas, 202",Tijuca,Goiânia,GO,74904616
+202,148,Matriz,"Rua Coronel Dulcídio, 2236",Funcionários,Uberlândia,MG,38677424
+203,149,Matriz,"Av. Paulista, 1704",Batel,Salvador,BA,40285959
+204,150,Matriz,"Av. Sete de Setembro, 4325",Trindade,Campinas,SP,13995805
+205,151,Sede Administrativa,"Av. Afonso Pena, 2299",Asa Sul,Vitória,ES,29428212
+206,152,Matriz,"Rua Voluntários da Pátria, 2122",Moinhos de Vento,Goiânia,GO,74403376
+207,152,Filial,"Rua das Palmeiras, 1049",Moinhos de Vento,Cuiabá,MT,78909066
+208,153,Matriz,"Rua Coronel Dulcídio, 327",Savassi,Belo Horizonte,MG,30908533
+209,154,Matriz,"Av. Beira Mar, 274",Jardim América,Natal,RN,59672528
+210,154,Filial,"Av. Beira Mar, 1164",Centro,Recife,PE,50420124
+211,155,Matriz,"Rua Marechal Deodoro, 2185",Batel,Ribeirão Preto,SP,14720861
+212,155,Filial,"Av. Dom Pedro II, 2358",Pinheiros,Vitória,ES,29088498
+213,156,Matriz,"Av. Getúlio Vargas, 457",Pituba,Porto Alegre,RS,90648024
+214,157,Matriz,"Rua Coronel Dulcídio, 1742",Distrito Industrial,Campinas,SP,13226037
+215,158,Sede Administrativa,"Av. Beira Mar, 752",Centro,Ribeirão Preto,SP,14491658
+216,159,Matriz,"Rua Voluntários da Pátria, 3907",Meireles,Sorocaba,SP,18635829
+217,160,Sede Administrativa,"Rod. BR-116, Km 98, 2828",Asa Sul,João Pessoa,PB,58138327
+218,161,Matriz,"Rua São José, 2206",Distrito Industrial,Recife,PE,50869887
+219,161,Filial,"Av. Dom Pedro II, 3619",Batel,Fortaleza,CE,60330870
+220,162,Sede Administrativa,"Rua Coronel Dulcídio, 1000",Botafogo,Uberlândia,MG,38042773
+221,162,Almoxarifado Central,"Rua das Palmeiras, 4024",Asa Sul,Belo Horizonte,MG,30516935
+222,163,Matriz,"Av. Dom Pedro II, 262",Funcionários,Fortaleza,CE,60714407
+223,163,Filial,"Av. Presidente Vargas, 3110",Trindade,Salvador,BA,40974282
+224,164,Sede Administrativa,"Rua Marechal Deodoro, 1781",Jardim América,Belém,PA,66840494
+225,165,Matriz,"Av. Afonso Pena, 1384",Pituba,Sorocaba,SP,18817357
+226,166,Matriz,"Rua Coronel Dulcídio, 789",Setor Bueno,Campo Grande,MS,79850389
+227,167,Matriz,"Rod. BR-116, Km 98, 2510",Água Verde,Porto Alegre,RS,90133997
+228,167,Filial,"Rua São José, 2086",Tijuca,Porto Alegre,RS,90448509
+229,168,Matriz,"Av. Beira Mar, 1520",Batel,Londrina,PR,86883855
+230,169,Matriz,"Av. Sete de Setembro, 3603",Moinhos de Vento,Maringá,PR,87018785
+231,169,Filial,"Av. Presidente Vargas, 1005",Centro,Curitiba,PR,80180077
+232,170,Sede Administrativa,"Av. Brasil, 1591",Centro,Belo Horizonte,MG,30219393
+233,171,Matriz,"Rua Marechal Deodoro, 3697",Botafogo,Joinville,SC,89494392
+234,172,Matriz,"Rua São José, 353",Botafogo,Belo Horizonte,MG,30419095
+235,172,Filial,"Rod. BR-116, Km 98, 1949",Jardim América,Belo Horizonte,MG,30553971
+236,173,Matriz,"Rua Coronel Dulcídio, 220",Batel,Goiânia,GO,74302001
+237,174,Sede Administrativa,"Av. Getúlio Vargas, 1747",Funcionários,Uberlândia,MG,38724248
+238,174,Almoxarifado Central,"Rod. BR-116, Km 98, 1107",Batel,Campinas,SP,13209174
+239,175,Matriz,"Av. Paulista, 571",Boa Viagem,Uberlândia,MG,38451538
+240,176,Matriz,"Av. Sete de Setembro, 393",Tijuca,São Paulo,SP,01110531
+241,176,Filial,"Av. Sete de Setembro, 1732",Meireles,Ribeirão Preto,SP,14164660
+242,177,Sede Administrativa,"Rua Coronel Dulcídio, 3004",Moema,Recife,PE,50158975
+243,178,Sede Administrativa,"Av. Beira Mar, 1242",Centro,Vitória,ES,29752485
+244,178,Almoxarifado Central,"Rua XV de Novembro, 744",Boa Viagem,Uberlândia,MG,38330096
+245,178,Unidade de Entrega,"Av. Getúlio Vargas, 3605",Jardim América,Niterói,RJ,24412369
+246,179,Sede Administrativa,"Av. Dom Pedro II, 2869",Centro,Salvador,BA,40867176
+247,179,Almoxarifado Central,"Rua Marechal Deodoro, 3359",Asa Sul,Fortaleza,CE,60675156
+248,180,Matriz,"Av. Independência, 2027",Funcionários,Brasília,DF,70761800
+249,180,Filial,"Av. Sete de Setembro, 541",Meireles,Campo Grande,MS,79272374
+250,181,Matriz,"Rua Voluntários da Pátria, 2919",Funcionários,Santos,SP,11298357
+251,181,Filial,"Rua Marechal Deodoro, 3143",Tijuca,Vitória,ES,29773337
+252,182,Matriz,"Rod. BR-116, Km 98, 1809",Asa Sul,Sorocaba,SP,18081865
+253,182,Filial,"Av. Presidente Vargas, 4301",Pituba,Rio de Janeiro,RJ,20914373
+254,183,Matriz,"Av. Getúlio Vargas, 3075",Bela Vista,Uberlândia,MG,38630823
+255,184,Sede Administrativa,"Rua São José, 2372",Pinheiros,Florianópolis,SC,88191970
+256,185,Sede Administrativa,"Rua Marechal Deodoro, 2714",Vila Nova,Uberlândia,MG,38838663
+257,185,Almoxarifado Central,"Rua Coronel Dulcídio, 3222",Moema,Vitória,ES,29943974
+258,186,Matriz,"Av. Afonso Pena, 3948",Tijuca,Brasília,DF,70940430
+259,186,Filial,"Av. Sete de Setembro, 4406",Batel,Brasília,DF,70019895
+260,186,Centro de Distribuição,"Av. Afonso Pena, 2059",Trindade,Cuiabá,MT,78465808
+261,187,Matriz,"Rua XV de Novembro, 1313",Funcionários,Brasília,DF,70998417
+262,188,Matriz,"Av. Dom Pedro II, 2162",Pituba,Porto Alegre,RS,90987315
+263,189,Sede Administrativa,"Rua Voluntários da Pátria, 202",Savassi,Florianópolis,SC,88580990
+264,190,Sede Administrativa,"Rua Voluntários da Pátria, 4453",Setor Bueno,Salvador,BA,40955769
+265,190,Almoxarifado Central,"Av. Beira Mar, 392",Centro,João Pessoa,PB,58852118
+266,190,Unidade de Entrega,"Rua São José, 1421",Centro,Natal,RN,59063098
+267,191,Sede Administrativa,"Rua XV de Novembro, 2512",Vila Nova,Uberlândia,MG,38414507
+268,192,Sede Administrativa,"Rua Marechal Deodoro, 66",Distrito Industrial,Belém,PA,66499676
+269,193,Matriz,"Av. Brasil, 1072",Asa Sul,Curitiba,PR,80388477
+270,194,Sede Administrativa,"Rua Voluntários da Pátria, 1969",Botafogo,Belo Horizonte,MG,30380632
+271,194,Almoxarifado Central,"Av. Independência, 4087",Distrito Industrial,São Paulo,SP,01219242
+272,195,Matriz,"Rua Voluntários da Pátria, 4335",Savassi,Belém,PA,66201170
+273,196,Sede Administrativa,"Av. Beira Mar, 4109",Meireles,Curitiba,PR,80542383
+274,197,Sede Administrativa,"Rua Voluntários da Pátria, 1662",Batel,Palmas,TO,77345217
+275,197,Almoxarifado Central,"Rua XV de Novembro, 842",Centro,Manaus,AM,69503281
+276,197,Unidade de Entrega,"Av. Brasil, 2788",Savassi,Manaus,AM,69259159
+277,198,Matriz,"Rua XV de Novembro, 1094",Jardim América,São Paulo,SP,01963762
+278,199,Sede Administrativa,"Rua Coronel Dulcídio, 1959",Distrito Industrial,Londrina,PR,86825727
+279,200,Sede Administrativa,"Rua Marechal Deodoro, 4218",Savassi,Curitiba,PR,80372654
+280,200,Almoxarifado Central,"Rod. BR-116, Km 98, 3692",Batel,Florianópolis,SC,88254963
+281,201,Matriz,"Av. Brasil, 4290",Trindade,Londrina,PR,86689624
+282,202,Sede Administrativa,"Rua Coronel Dulcídio, 2742",Batel,Londrina,PR,86109940
+283,203,Matriz,"Av. Dom Pedro II, 3129",Pinheiros,João Pessoa,PB,58419758
+284,203,Filial,"Av. Brasil, 3022",Centro,Recife,PE,50077312
+285,204,Matriz,"Rua Voluntários da Pátria, 1512",Pinheiros,Brasília,DF,70022536
+286,205,Matriz,"Rua Coronel Dulcídio, 585",Bela Vista,Campinas,SP,13151448
+287,205,Filial,"Av. Afonso Pena, 1620",Moinhos de Vento,Ribeirão Preto,SP,14396566
+288,205,Centro de Distribuição,"Av. Dom Pedro II, 3568",Moema,Rio de Janeiro,RJ,20965752
+289,206,Matriz,"Rod. BR-116, Km 98, 1764",Vila Nova,Cuiabá,MT,78822781
+290,206,Filial,"Rua XV de Novembro, 1421",Tijuca,Campo Grande,MS,79406968
+291,206,Centro de Distribuição,"Rod. BR-116, Km 98, 4300",Asa Sul,Cuiabá,MT,78187693
+292,207,Matriz,"Rua Voluntários da Pátria, 3293",Pinheiros,Santos,SP,11320863
+293,208,Matriz,"Rua Coronel Dulcídio, 3745",Asa Sul,Rio de Janeiro,RJ,20453515
+294,209,Matriz,"Rua XV de Novembro, 2314",Moema,João Pessoa,PB,58103189
+295,210,Matriz,"Av. Presidente Vargas, 3373",Trindade,Santos,SP,11794617
+296,210,Filial,"Rod. BR-116, Km 98, 4249",Água Verde,São Paulo,SP,01907507
+297,211,Matriz,"Av. Brasil, 3119",Água Verde,São Paulo,SP,01605561
+298,212,Sede Administrativa,"Av. Brasil, 313",Água Verde,Ribeirão Preto,SP,14161156
+299,213,Sede Administrativa,"Av. Beira Mar, 2545",Vila Nova,Sorocaba,SP,18179750
+300,214,Matriz,"Rua XV de Novembro, 3774",Jardim América,Brasília,DF,70386559
+301,215,Matriz,"Av. Afonso Pena, 1114",Pinheiros,Porto Alegre,RS,90324803
+302,216,Matriz,"Rod. BR-116, Km 98, 3819",Asa Sul,Recife,PE,50604118
+303,217,Matriz,"Av. Getúlio Vargas, 832",Pituba,Maringá,PR,87732582
+304,218,Sede Administrativa,"Rua XV de Novembro, 911",Tijuca,São Paulo,SP,01803774
+305,218,Almoxarifado Central,"Rua Coronel Dulcídio, 3744",Batel,Rio de Janeiro,RJ,20265045
+306,218,Unidade de Entrega,"Av. Paulista, 3836",Centro,Sorocaba,SP,18076751
+307,219,Matriz,"Rua XV de Novembro, 726",Moinhos de Vento,Salvador,BA,40688938
+308,220,Matriz,"Av. Getúlio Vargas, 685",Centro,Belo Horizonte,MG,30710287
+309,220,Filial,"Rua Marechal Deodoro, 3659",Meireles,Santos,SP,11186583
+310,221,Matriz,"Rua das Palmeiras, 2004",Pinheiros,Londrina,PR,86095825
+311,221,Filial,"Rua Coronel Dulcídio, 278",Centro,Curitiba,PR,80353492
+312,222,Sede Administrativa,"Av. Presidente Vargas, 3555",Bela Vista,Salvador,BA,40243697
+313,223,Matriz,"Rua das Palmeiras, 409",Vila Nova,Santos,SP,11928472
+314,224,Matriz,"Rod. BR-116, Km 98, 603",Boa Viagem,Ribeirão Preto,SP,14018506
+315,224,Filial,"Av. Beira Mar, 3182",Tijuca,Vitória,ES,29671709
+316,224,Centro de Distribuição,"Av. Brasil, 1955",Centro,Sorocaba,SP,18646288
+317,225,Sede Administrativa,"Av. Presidente Vargas, 1724",Jardim América,Florianópolis,SC,88249628
+318,226,Sede Administrativa,"Rua Voluntários da Pátria, 2763",Boa Viagem,Cuiabá,MT,78254016
+319,226,Almoxarifado Central,"Av. Paulista, 2084",Moema,Goiânia,GO,74637600
+320,227,Sede Administrativa,"Rua Marechal Deodoro, 801",Batel,Vitória,ES,29621418
+321,227,Almoxarifado Central,"Av. Afonso Pena, 1985",Tijuca,Uberlândia,MG,38081961
+322,227,Unidade de Entrega,"Av. Beira Mar, 2601",Batel,Niterói,RJ,24756729
+323,228,Matriz,"Rua Coronel Dulcídio, 1326",Botafogo,Niterói,RJ,24020773
+324,229,Sede Administrativa,"Rua Marechal Deodoro, 3894",Pinheiros,Niterói,RJ,24162240
+325,230,Sede Administrativa,"Rua XV de Novembro, 3398",Jardim América,Curitiba,PR,80966371
+326,231,Matriz,"Rua Voluntários da Pátria, 3963",Jardim América,Goiânia,GO,74966229
+327,231,Filial,"Av. Brasil, 1261",Savassi,Cuiabá,MT,78634845
+328,232,Matriz,"Rua São José, 4151",Moinhos de Vento,Salvador,BA,40690472
+329,233,Sede Administrativa,"Rua XV de Novembro, 3472",Tijuca,Goiânia,GO,74437090
+330,234,Sede Administrativa,"Av. Getúlio Vargas, 1621",Savassi,Fortaleza,CE,60946102
+331,235,Sede Administrativa,"Rod. BR-116, Km 98, 4024",Bela Vista,Belo Horizonte,MG,30009968
+332,236,Matriz,"Rod. BR-116, Km 98, 2810",Distrito Industrial,Natal,RN,59450314
+333,236,Filial,"Rua das Palmeiras, 2860",Boa Viagem,Fortaleza,CE,60856526
+334,236,Centro de Distribuição,"Rua das Palmeiras, 3314",Pituba,Recife,PE,50640479
+335,237,Matriz,"Av. Dom Pedro II, 186",Meireles,Santos,SP,11915862
+336,238,Matriz,"Av. Sete de Setembro, 3202",Funcionários,João Pessoa,PB,58636667
+337,238,Filial,"Rua Marechal Deodoro, 4310",Trindade,Recife,PE,50822987
+338,238,Centro de Distribuição,"Av. Paulista, 1097",Botafogo,João Pessoa,PB,58835527
+339,239,Matriz,"Av. Brasil, 1362",Boa Viagem,Belém,PA,66946495
+340,240,Matriz,"Rua XV de Novembro, 2861",Pituba,Campinas,SP,13954379
+341,240,Filial,"Rua Coronel Dulcídio, 1961",Moema,Niterói,RJ,24271679
+342,240,Centro de Distribuição,"Rua São José, 768",Bela Vista,Campinas,SP,13093469
+343,241,Matriz,"Av. Afonso Pena, 3229",Setor Bueno,Goiânia,GO,74335169
+344,242,Sede Administrativa,"Rua São José, 1843",Botafogo,João Pessoa,PB,58713011
+345,242,Almoxarifado Central,"Rua Marechal Deodoro, 2371",Água Verde,Natal,RN,59783349
+346,243,Sede Administrativa,"Av. Paulista, 1516",Botafogo,João Pessoa,PB,58762729
+347,243,Almoxarifado Central,"Rua São José, 1354",Centro,Natal,RN,59574559
+348,244,Matriz,"Rua Marechal Deodoro, 2699",Trindade,Niterói,RJ,24907915
+349,245,Sede Administrativa,"Av. Afonso Pena, 124",Meireles,Manaus,AM,69761221
+350,245,Almoxarifado Central,"Av. Sete de Setembro, 1259",Pituba,Palmas,TO,77996564
+351,246,Sede Administrativa,"Rua Marechal Deodoro, 3359",Moema,Salvador,BA,40035644
+352,247,Matriz,"Rua XV de Novembro, 1049",Botafogo,Rio de Janeiro,RJ,20672566
+353,248,Sede Administrativa,"Rua XV de Novembro, 4453",Batel,Vitória,ES,29425019
+354,249,Sede Administrativa,"Av. Beira Mar, 2624",Bela Vista,Curitiba,PR,80041044
+355,250,Matriz,"Av. Brasil, 2084",Funcionários,Caxias do Sul,RS,95048408
+356,250,Filial,"Rua São José, 4425",Asa Sul,Joinville,SC,89146648
+357,250,Centro de Distribuição,"Rod. BR-116, Km 98, 2613",Tijuca,Joinville,SC,89955025
+358,251,Sede Administrativa,"Rua Coronel Dulcídio, 659",Moinhos de Vento,Santos,SP,11267352
+359,252,Matriz,"Rua Coronel Dulcídio, 1307",Boa Viagem,Campo Grande,MS,79826051
+360,253,Matriz,"Av. Dom Pedro II, 2288",Água Verde,Curitiba,PR,80911060
+361,254,Sede Administrativa,"Rod. BR-116, Km 98, 832",Tijuca,Campinas,SP,13365848
+362,255,Sede Administrativa,"Rua Marechal Deodoro, 3153",Trindade,Manaus,AM,69771146
+363,255,Almoxarifado Central,"Av. Paulista, 3082",Moema,Manaus,AM,69711160
+364,256,Matriz,"Rua XV de Novembro, 2016",Vila Nova,Recife,PE,50173133
+365,257,Matriz,"Rua Voluntários da Pátria, 4376",Distrito Industrial,Maringá,PR,87044413
+366,257,Filial,"Av. Beira Mar, 1430",Tijuca,Joinville,SC,89947701
+367,258,Matriz,"Av. Brasil, 3274",Pinheiros,Maringá,PR,87967894
+368,259,Matriz,"Av. Getúlio Vargas, 3343",Meireles,Campo Grande,MS,79009294
+369,260,Matriz,"Rua São José, 3035",Setor Bueno,Uberlândia,MG,38935532
+370,261,Matriz,"Rua Coronel Dulcídio, 2763",Jardim América,João Pessoa,PB,58168099
+371,262,Sede Administrativa,"Av. Sete de Setembro, 223",Água Verde,Uberlândia,MG,38163097
+372,263,Matriz,"Rua Voluntários da Pátria, 3565",Pinheiros,Curitiba,PR,80496912
+373,263,Filial,"Av. Sete de Setembro, 4165",Distrito Industrial,Porto Alegre,RS,90189989
+374,264,Matriz,"Av. Paulista, 3165",Setor Bueno,Manaus,AM,69550472
+375,265,Matriz,"Rua das Palmeiras, 3474",Moema,Campo Grande,MS,79335377
+376,266,Sede Administrativa,"Rod. BR-116, Km 98, 3028",Boa Viagem,Porto Alegre,RS,90319141
+377,267,Matriz,"Av. Sete de Setembro, 1118",Distrito Industrial,Salvador,BA,40126200
+378,268,Matriz,"Rua Marechal Deodoro, 408",Água Verde,Palmas,TO,77201019
+379,269,Matriz,"Av. Paulista, 1608",Pituba,Recife,PE,50519072
+380,270,Sede Administrativa,"Av. Afonso Pena, 122",Tijuca,Manaus,AM,69477564
+381,271,Matriz,"Av. Independência, 1139",Savassi,Fortaleza,CE,60915808
+382,271,Filial,"Rua Voluntários da Pátria, 1770",Moinhos de Vento,Salvador,BA,40121828
+383,271,Centro de Distribuição,"Rua das Palmeiras, 3073",Boa Viagem,Salvador,BA,40087289
+384,272,Sede Administrativa,"Av. Sete de Setembro, 3179",Savassi,Palmas,TO,77912288
+385,272,Almoxarifado Central,"Av. Afonso Pena, 3672",Moema,Palmas,TO,77340014
+386,272,Unidade de Entrega,"Av. Afonso Pena, 3289",Água Verde,Manaus,AM,69467723
+387,273,Matriz,"Av. Getúlio Vargas, 2360",Centro,Fortaleza,CE,60325226
+388,273,Filial,"Av. Getúlio Vargas, 3279",Distrito Industrial,Recife,PE,50196972
+389,273,Centro de Distribuição,"Rua Marechal Deodoro, 640",Setor Bueno,Salvador,BA,40257167
+390,274,Matriz,"Av. Independência, 1218",Distrito Industrial,Campo Grande,MS,79014152
+391,274,Filial,"Av. Sete de Setembro, 4493",Boa Viagem,Brasília,DF,70894141
+392,275,Sede Administrativa,"Av. Independência, 1058",Centro,Caxias do Sul,RS,95864996
+393,276,Matriz,"Rua São José, 1900",Pituba,Brasília,DF,70720126
+394,277,Sede Administrativa,"Rua XV de Novembro, 405",Distrito Industrial,Belém,PA,66158442
+395,278,Matriz,"Av. Presidente Vargas, 3709",Botafogo,Vitória,ES,29854222
+396,279,Matriz,"Rod. BR-116, Km 98, 3441",Distrito Industrial,Goiânia,GO,74832046
+397,280,Matriz,"Av. Brasil, 3018",Moinhos de Vento,Joinville,SC,89496947
+398,281,Sede Administrativa,"Rua Voluntários da Pátria, 507",Água Verde,Florianópolis,SC,88122930
+399,282,Sede Administrativa,"Av. Brasil, 3461",Água Verde,Recife,PE,50802598
+400,283,Matriz,"Av. Paulista, 1471",Tijuca,Fortaleza,CE,60168137
+401,284,Matriz,"Av. Presidente Vargas, 508",Moema,Belém,PA,66411346
+402,284,Filial,"Rua XV de Novembro, 3887",Botafogo,Belém,PA,66328403
+403,285,Sede Administrativa,"Rua XV de Novembro, 1785",Distrito Industrial,Rio de Janeiro,RJ,20011510
+404,286,Sede Administrativa,"Av. Dom Pedro II, 813",Funcionários,Ribeirão Preto,SP,14008890
+405,287,Sede Administrativa,"Rua Marechal Deodoro, 244",Trindade,Natal,RN,59834739
+406,288,Matriz,"Rua Marechal Deodoro, 1369",Tijuca,Goiânia,GO,74541380
+407,288,Filial,"Av. Beira Mar, 1124",Boa Viagem,Cuiabá,MT,78304969
+408,289,Matriz,"Rua São José, 764",Botafogo,Manaus,AM,69098685
+409,290,Matriz,"Av. Beira Mar, 1200",Bela Vista,Porto Alegre,RS,90596360
+410,290,Filial,"Av. Paulista, 3027",Funcionários,Florianópolis,SC,88420415
+411,290,Centro de Distribuição,"Rua Marechal Deodoro, 3661",Meireles,Florianópolis,SC,88537373
+412,291,Sede Administrativa,"Av. Sete de Setembro, 2431",Pituba,Sorocaba,SP,18165890
+413,292,Matriz,"Av. Getúlio Vargas, 937",Pituba,Manaus,AM,69805533
+414,293,Matriz,"Rod. BR-116, Km 98, 1242",Pinheiros,Rio de Janeiro,RJ,20335740
+415,294,Matriz,"Av. Beira Mar, 3488",Tijuca,Cuiabá,MT,78224505
+416,294,Filial,"Av. Getúlio Vargas, 490",Vila Nova,Cuiabá,MT,78938429
+417,295,Sede Administrativa,"Av. Afonso Pena, 687",Trindade,Sorocaba,SP,18646460
+418,295,Almoxarifado Central,"Av. Dom Pedro II, 2642",Centro,Ribeirão Preto,SP,14157817
+419,296,Sede Administrativa,"Av. Presidente Vargas, 1820",Meireles,Joinville,SC,89219952
+420,296,Almoxarifado Central,"Av. Brasil, 3083",Meireles,Londrina,PR,86016977
+421,297,Matriz,"Av. Dom Pedro II, 978",Batel,Ribeirão Preto,SP,14481111
+422,298,Matriz,"Rua Coronel Dulcídio, 899",Botafogo,Porto Alegre,RS,90786372
+423,299,Sede Administrativa,"Av. Sete de Setembro, 2922",Asa Sul,Brasília,DF,70432993
+424,299,Almoxarifado Central,"Av. Brasil, 3119",Moema,Campo Grande,MS,79532216
+425,300,Matriz,"Av. Dom Pedro II, 2795",Batel,Palmas,TO,77599982
+426,300,Filial,"Rua Voluntários da Pátria, 3256",Pinheiros,Manaus,AM,69646203

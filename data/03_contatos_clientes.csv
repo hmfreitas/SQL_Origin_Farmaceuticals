@@ -1,0 +1,503 @@
+id_contato,id_cliente,nome_contato,cargo_setor,email,telefone,contato_principal
+1,1,Letícia Pinto,Gerente de Compras,leticia.pinto@cliente1.com.br,(41) 98212-7347,True
+2,1,Matheus Ribeiro,Farmacêutico(a) Responsável,matheus.ribeiro@cliente1.com.br,(41) 98857-5067,False
+3,2,Rodrigo Rodrigues,Diretor(a) Administrativo,rodrigo.rodrigues@cliente2.com.br,(19) 99463-5760,True
+4,2,Henrique Cardoso,Gerente de Compras,henrique.cardoso@cliente2.com.br,(19) 99454-3913,False
+5,3,Lucas Ribeiro,Comprador(a) Sênior,lucas.ribeiro@cliente3.com.br,(62) 98051-7240,True
+6,3,Amanda Santos,Comprador(a) Sênior,amanda.santos@cliente3.com.br,(62) 98409-5374,False
+7,3,Felipe Lima,Analista Financeiro,felipe.lima@cliente3.com.br,(62) 98299-2016,False
+8,4,Vinícius Barbosa,Pregoeiro(a) / Licitações,vinicius.barbosa@saude.brasiliabrasilia.gov.br,(65) 99897-7251,True
+9,5,Rodrigo Moura,Gerente de Compras,rodrigo.moura@cliente5.com.br,(65) 98602-8353,True
+10,5,Letícia Freitas,Comprador(a) Sênior,leticia.freitas@cliente5.com.br,(65) 98382-3847,False
+11,6,Ana Paula Moura,Secretário(a) Adjunto de Saúde,ana.moura@saude.curitibacuritiba.gov.br,(47) 99726-5934,True
+12,7,Beatriz Fernandes,Gerente de Compras,beatriz.fernandes@cliente7.com.br,(47) 99809-4495,True
+13,7,Gabriela Araújo,Analista Financeiro,gabriela.araujo@cliente7.com.br,(47) 98601-4579,False
+14,8,Carla Ribeiro,Secretário(a) Adjunto de Saúde,carla.ribeiro@saude.florianopolisflorianopolis.gov.br,(51) 98912-8975,True
+15,9,Natália Dias,Pregoeiro(a) / Licitações,natalia.dias@saude.portoalegre.gov.br,(41) 98421-9810,True
+16,9,Natália Barros,Pregoeiro(a) / Licitações,natalia.barros@saude.portoalegre.gov.br,(41) 99529-3519,False
+17,10,Daniel Martins,Farmacêutico(a) Responsável,daniel.martins@cliente10.com.br,(81) 98886-6183,True
+18,10,Mariana Carvalho,Comprador(a) Sênior,mariana.carvalho@cliente10.com.br,(81) 99095-1096,False
+19,10,Rafael Moura,Diretor(a) Administrativo,rafael.moura@cliente10.com.br,(81) 98093-2189,False
+20,11,Gustavo Pinto,Farmacêutico(a) Responsável,gustavo.pinto@cliente11.com.br,(71) 99631-9941,True
+21,12,Aline Rodrigues,Analista Financeiro,aline.rodrigues@cliente12.com.br,(91) 98433-7760,True
+22,12,Amanda Costa,Gerente de Compras,amanda.costa@cliente12.com.br,(91) 98452-5140,False
+23,13,Cláudia Araújo,Analista Financeiro,claudia.araujo@cliente13.com.br,(51) 98262-4842,True
+24,14,Natália Costa,Comprador(a) Sênior,natalia.costa@cliente14.com.br,(62) 98641-5033,True
+25,14,Diego Barbosa,Farmacêutico(a) Responsável,diego.barbosa@cliente14.com.br,(62) 98566-6889,False
+26,15,Gustavo Campos,Diretor(a) Administrativo,gustavo.campos@cliente15.com.br,(21) 98402-5312,True
+27,15,Rafael Pinto,Comprador(a) Sênior,rafael.pinto@cliente15.com.br,(21) 99827-1305,False
+28,16,Gustavo Martins,Secretário(a) Adjunto de Saúde,gustavo.martins@saude.santossantos.gov.br,(21) 99045-2483,True
+29,16,Bianca Fernandes,Secretário(a) Adjunto de Saúde,bianca.fernandes@saude.santossantos.gov.br,(21) 98021-4913,False
+30,17,Carla Carvalho,Farmacêutico(a) Responsável,carla.carvalho@cliente17.com.br,(19) 99879-8448,True
+31,18,Bianca Fernandes,Analista Financeiro,bianca.fernandes@cliente18.com.br,(19) 98997-8898,True
+32,19,Diego Gomes,Analista Financeiro,diego.gomes@cliente19.com.br,(51) 99475-2856,True
+33,19,Sérgio Freitas,Farmacêutico(a) Responsável,sergio.freitas@cliente19.com.br,(51) 98981-4452,False
+34,20,Ana Paula Costa,Analista Financeiro,ana.costa@cliente20.com.br,(61) 99889-3949,True
+35,20,Bianca Mendes,Diretor(a) Administrativo,bianca.mendes@cliente20.com.br,(61) 99305-1305,False
+36,20,Vinícius Oliveira,Gerente de Compras,vinicius.oliveira@cliente20.com.br,(61) 98919-8723,False
+37,21,Bruno Silva,Coordenador(a) de Compras,bruno.silva@saude.sorocabasorocaba.gov.br,(19) 99070-9263,True
+38,22,Fábio Fernandes,Comprador(a) Sênior,fabio.fernandes@cliente22.com.br,(31) 99428-9680,True
+39,22,Natália Almeida,Farmacêutico(a) Responsável,natalia.almeida@cliente22.com.br,(31) 99617-7246,False
+40,22,Henrique Monteiro,Diretor(a) Administrativo,henrique.monteiro@cliente22.com.br,(31) 98200-7971,False
+41,23,Larissa Ribeiro,Comprador(a) Sênior,larissa.ribeiro@cliente23.com.br,(61) 98768-4365,True
+42,23,Matheus Gomes,Analista Financeiro,matheus.gomes@cliente23.com.br,(61) 98218-3535,False
+43,24,Sérgio Costa,Analista Financeiro,sergio.costa@cliente24.com.br,(65) 99145-8925,True
+44,25,Tatiane Ribeiro,Farmacêutico(a) Responsável,tatiane.ribeiro@cliente25.com.br,(91) 99609-6544,True
+45,25,Ana Paula Costa,Farmacêutico(a) Responsável,ana.costa@cliente25.com.br,(91) 99975-1086,False
+46,25,Beatriz Dias,Gerente de Compras,beatriz.dias@cliente25.com.br,(91) 98965-8133,False
+47,26,Ana Paula Moura,Gerente de Compras,ana.moura@cliente26.com.br,(81) 99311-9099,True
+48,26,Leonardo Silva,Gerente de Compras,leonardo.silva@cliente26.com.br,(81) 99741-9489,False
+49,27,Bianca Fernandes,Farmacêutico(a) Responsável,bianca.fernandes@cliente27.com.br,(47) 98830-4281,True
+50,28,Débora Cardoso,Farmacêutico(a) CAF,debora.cardoso@saude.brasiliabrasilia.gov.br,(61) 99177-1076,True
+51,29,Leonardo Carvalho,Diretor(a) Administrativo,leonardo.carvalho@cliente29.com.br,(21) 98990-4985,True
+52,29,Gabriela Moura,Farmacêutico(a) Responsável,gabriela.moura@cliente29.com.br,(21) 99395-8548,False
+53,29,Mariana Rocha,Comprador(a) Sênior,mariana.rocha@cliente29.com.br,(21) 98528-2106,False
+54,30,Gabriela Oliveira,Secretário(a) Adjunto de Saúde,gabriela.oliveira@saude.vitoriavitoria.gov.br,(31) 99907-3924,True
+55,31,Tatiane Almeida,Gerente de Compras,tatiane.almeida@cliente31.com.br,(81) 99709-5091,True
+56,31,Henrique Pereira,Comprador(a) Sênior,henrique.pereira@cliente31.com.br,(81) 98245-2285,False
+57,32,Bianca Almeida,Secretário(a) Adjunto de Saúde,bianca.almeida@saude.palmaspalmas.gov.br,(92) 98262-1887,True
+58,32,Natália Rocha,Secretário(a) Adjunto de Saúde,natalia.rocha@saude.palmaspalmas.gov.br,(92) 98066-9232,False
+59,32,Henrique Carvalho,Coordenador(a) de Compras,henrique.carvalho@saude.palmaspalmas.gov.br,(92) 98936-2972,False
+60,33,Gabriela Fernandes,Gerente de Compras,gabriela.fernandes@cliente33.com.br,(65) 99021-7945,True
+61,34,Natália Castro,Farmacêutico(a) Responsável,natalia.castro@cliente34.com.br,(61) 98401-3389,True
+62,34,Amanda Rocha,Comprador(a) Sênior,amanda.rocha@cliente34.com.br,(61) 98361-7906,False
+63,35,Sérgio Dias,Comprador(a) Sênior,sergio.dias@cliente35.com.br,(62) 98921-6483,True
+64,36,Henrique Araújo,Diretor(a) Administrativo,henrique.araujo@cliente36.com.br,(21) 98998-8322,True
+65,36,Beatriz Carvalho,Diretor(a) Administrativo,beatriz.carvalho@cliente36.com.br,(21) 98586-8598,False
+66,36,Amanda Castro,Gerente de Compras,amanda.castro@cliente36.com.br,(21) 99311-6527,False
+67,37,Leonardo Moura,Analista Financeiro,leonardo.moura@cliente37.com.br,(21) 99531-9535,True
+68,37,Leonardo Gomes,Gerente de Compras,leonardo.gomes@cliente37.com.br,(21) 98376-1378,False
+69,38,Beatriz Souza,Analista Financeiro,beatriz.souza@cliente38.com.br,(47) 99265-3544,True
+70,39,Matheus Castro,Farmacêutico(a) CAF,matheus.castro@saude.belohorizonte.gov.br,(21) 98956-9856,True
+71,40,Lucas Ribeiro,Gerente de Compras,lucas.ribeiro@cliente40.com.br,(41) 98704-5698,True
+72,41,Natália Carvalho,Gerente de Compras,natalia.carvalho@cliente41.com.br,(31) 98334-7385,True
+73,42,Leonardo Nascimento,Diretor(a) Administrativo,leonardo.nascimento@cliente42.com.br,(51) 99007-4076,True
+74,42,Matheus Silva,Gerente de Compras,matheus.silva@cliente42.com.br,(51) 98101-9764,False
+75,43,Fábio Lima,Farmacêutico(a) CAF,fabio.lima@saude.fortalezafortaleza.gov.br,(81) 98760-8597,True
+76,44,Vanessa Carvalho,Farmacêutico(a) Responsável,vanessa.carvalho@cliente44.com.br,(41) 98506-1549,True
+77,44,Rodrigo Martins,Comprador(a) Sênior,rodrigo.martins@cliente44.com.br,(41) 99067-4415,False
+78,45,Tatiane Souza,Coordenador(a) de Compras,tatiane.souza@saude.fortalezafortaleza.gov.br,(71) 99296-8113,True
+79,46,Carla Moura,Comprador(a) Sênior,carla.moura@cliente46.com.br,(19) 98509-3583,True
+80,47,Henrique Cavalcanti,Farmacêutico(a) Responsável,henrique.cavalcanti@cliente47.com.br,(85) 99501-4161,True
+81,47,Mariana Barbosa,Farmacêutico(a) Responsável,mariana.barbosa@cliente47.com.br,(85) 98733-3207,False
+82,47,Eduardo Campos,Comprador(a) Sênior,eduardo.campos@cliente47.com.br,(85) 98993-8168,False
+83,48,Leonardo Lima,Analista Financeiro,leonardo.lima@cliente48.com.br,(19) 99109-7014,True
+84,49,Rodrigo Ribeiro,Farmacêutico(a) CAF,rodrigo.ribeiro@saude.natalnatal.gov.br,(81) 99568-3525,True
+85,49,Vinícius Araújo,Farmacêutico(a) CAF,vinicius.araujo@saude.natalnatal.gov.br,(81) 99312-6276,False
+86,49,Larissa Souza,Secretário(a) Adjunto de Saúde,larissa.souza@saude.natalnatal.gov.br,(81) 99349-2092,False
+87,50,Eduardo Santos,Analista Financeiro,eduardo.santos@cliente50.com.br,(51) 98452-2161,True
+88,51,Ana Paula Dias,Secretário(a) Adjunto de Saúde,ana.dias@saude.londrinalondrina.gov.br,(47) 98544-9667,True
+89,52,Vanessa Monteiro,Gerente de Compras,vanessa.monteiro@cliente52.com.br,(19) 99143-7802,True
+90,53,Matheus Castro,Analista Financeiro,matheus.castro@cliente53.com.br,(81) 98844-8054,True
+91,53,Matheus Mendes,Gerente de Compras,matheus.mendes@cliente53.com.br,(81) 99153-9939,False
+92,53,Tatiane Carvalho,Diretor(a) Administrativo,tatiane.carvalho@cliente53.com.br,(81) 99896-5162,False
+93,54,Diego Rodrigues,Setor de Empenhos e Financeiro,diego.rodrigues@saude.ribeiraopreto.gov.br,(21) 98044-5521,True
+94,55,Rafael Pinto,Setor de Empenhos e Financeiro,rafael.pinto@saude.saopaulo.gov.br,(19) 99623-8905,True
+95,55,Letícia Rocha,Secretário(a) Adjunto de Saúde,leticia.rocha@saude.saopaulo.gov.br,(19) 99678-2562,False
+96,56,Diego Pinto,Diretor(a) Administrativo,diego.pinto@cliente56.com.br,(41) 99901-1187,True
+97,56,Daniel Santos,Analista Financeiro,daniel.santos@cliente56.com.br,(41) 99073-1674,False
+98,56,Matheus Alves,Diretor(a) Administrativo,matheus.alves@cliente56.com.br,(41) 98306-6354,False
+99,57,Vinícius Cavalcanti,Farmacêutico(a) CAF,vinicius.cavalcanti@saude.riojaneiro.gov.br,(31) 98303-3165,True
+100,58,Cláudia Carvalho,Diretor(a) Administrativo,claudia.carvalho@cliente58.com.br,(19) 98401-9589,True
+101,59,Matheus Fernandes,Secretário(a) Adjunto de Saúde,matheus.fernandes@saude.goianiagoiania.gov.br,(61) 99342-1396,True
+102,60,Ana Paula Almeida,Secretário(a) Adjunto de Saúde,ana.almeida@saude.caxiassul.gov.br,(51) 99897-3419,True
+103,61,Amanda Barbosa,Comprador(a) Sênior,amanda.barbosa@cliente61.com.br,(51) 98771-9631,True
+104,61,Pedro Nascimento,Gerente de Compras,pedro.nascimento@cliente61.com.br,(51) 98123-5653,False
+105,62,Bruno Silva,Setor de Empenhos e Financeiro,bruno.silva@saude.maringamaringa.gov.br,(47) 99776-7332,True
+106,62,Diego Carvalho,Secretário(a) Adjunto de Saúde,diego.carvalho@saude.maringamaringa.gov.br,(47) 99453-2631,False
+107,62,Matheus Rocha,Secretário(a) Adjunto de Saúde,matheus.rocha@saude.maringamaringa.gov.br,(47) 99088-2442,False
+108,63,Henrique Barros,Setor de Empenhos e Financeiro,henrique.barros@saude.ribeiraopreto.gov.br,(21) 98483-9212,True
+109,64,Beatriz Pinto,Farmacêutico(a) CAF,beatriz.pinto@saude.curitibacuritiba.gov.br,(41) 99066-4726,True
+110,65,Gustavo Lima,Diretor(a) Administrativo,gustavo.lima@cliente65.com.br,(19) 99862-3215,True
+111,65,Natália Cardoso,Gerente de Compras,natalia.cardoso@cliente65.com.br,(19) 99343-3589,False
+112,66,Aline Martins,Setor de Empenhos e Financeiro,aline.martins@saude.fortalezafortaleza.gov.br,(81) 98311-4079,True
+113,67,Sérgio Pereira,Diretor(a) Administrativo,sergio.pereira@cliente67.com.br,(61) 99732-8680,True
+114,68,Tatiane Oliveira,Gerente de Compras,tatiane.oliveira@cliente68.com.br,(71) 99898-8197,True
+115,68,Cláudia Barbosa,Analista Financeiro,claudia.barbosa@cliente68.com.br,(71) 99775-8496,False
+116,69,Vanessa Ribeiro,Secretário(a) Adjunto de Saúde,vanessa.ribeiro@saude.cuiabacuiaba.gov.br,(61) 98810-1643,True
+117,69,Daniel Ribeiro,Pregoeiro(a) / Licitações,daniel.ribeiro@saude.cuiabacuiaba.gov.br,(61) 98388-5770,False
+118,70,Beatriz Pinto,Diretor(a) Administrativo,beatriz.pinto@cliente70.com.br,(62) 98231-3945,True
+119,70,Gustavo Carvalho,Farmacêutico(a) Responsável,gustavo.carvalho@cliente70.com.br,(62) 98662-8387,False
+120,71,Carla Oliveira,Diretor(a) Administrativo,carla.oliveira@cliente71.com.br,(81) 99448-7292,True
+121,72,Aline Lima,Farmacêutico(a) CAF,aline.lima@saude.joinvillejoinville.gov.br,(47) 98591-3960,True
+122,72,Larissa Campos,Coordenador(a) de Compras,larissa.campos@saude.joinvillejoinville.gov.br,(47) 99966-4323,False
+123,73,Sérgio Martins,Farmacêutico(a) CAF,sergio.martins@saude.brasiliabrasilia.gov.br,(65) 98904-2300,True
+124,74,Amanda Castro,Comprador(a) Sênior,amanda.castro@cliente74.com.br,(61) 99366-5889,True
+125,74,Gabriela Cardoso,Comprador(a) Sênior,gabriela.cardoso@cliente74.com.br,(61) 98100-2784,False
+126,75,Pedro Oliveira,Setor de Empenhos e Financeiro,pedro.oliveira@saude.reciferecife.gov.br,(81) 98661-7038,True
+127,75,Daniel Dias,Pregoeiro(a) / Licitações,daniel.dias@saude.reciferecife.gov.br,(81) 99553-8001,False
+128,76,Beatriz Rocha,Diretor(a) Administrativo,beatriz.rocha@cliente76.com.br,(85) 99912-5705,True
+129,76,Natália Mendes,Analista Financeiro,natalia.mendes@cliente76.com.br,(85) 98531-9608,False
+130,77,Rodrigo Silva,Comprador(a) Sênior,rodrigo.silva@cliente77.com.br,(81) 98049-8616,True
+131,78,Eduardo Cavalcanti,Comprador(a) Sênior,eduardo.cavalcanti@cliente78.com.br,(21) 98630-5919,True
+132,78,Matheus Moura,Comprador(a) Sênior,matheus.moura@cliente78.com.br,(21) 98233-6460,False
+133,79,Gustavo Rocha,Coordenador(a) de Compras,gustavo.rocha@saude.salvadorsalvador.gov.br,(85) 99284-8546,True
+134,79,Gabriela Martins,Farmacêutico(a) CAF,gabriela.martins@saude.salvadorsalvador.gov.br,(85) 99900-1917,False
+135,80,Daniel Costa,Secretário(a) Adjunto de Saúde,daniel.costa@saude.campinascampinas.gov.br,(19) 98239-6050,True
+136,80,Matheus Barbosa,Pregoeiro(a) / Licitações,matheus.barbosa@saude.campinascampinas.gov.br,(19) 98556-7780,False
+137,81,Beatriz Martins,Secretário(a) Adjunto de Saúde,beatriz.martins@saude.caxiassul.gov.br,(41) 98051-8907,True
+138,82,Lucas Lima,Pregoeiro(a) / Licitações,lucas.lima@saude.belembelem.gov.br,(91) 99407-2426,True
+139,83,Rodrigo Rodrigues,Setor de Empenhos e Financeiro,rodrigo.rodrigues@saude.ribeiraopreto.gov.br,(21) 98566-9720,True
+140,83,Matheus Moura,Farmacêutico(a) CAF,matheus.moura@saude.ribeiraopreto.gov.br,(21) 99374-2927,False
+141,83,Priscila Pereira,Coordenador(a) de Compras,priscila.pereira@saude.ribeiraopreto.gov.br,(21) 98560-2875,False
+142,84,Aline Mendes,Analista Financeiro,aline.mendes@cliente84.com.br,(11) 99107-8268,True
+143,85,Leonardo Mendes,Analista Financeiro,leonardo.mendes@cliente85.com.br,(51) 98639-6444,True
+144,85,Rodrigo Barbosa,Diretor(a) Administrativo,rodrigo.barbosa@cliente85.com.br,(51) 98160-8629,False
+145,86,Eduardo Cardoso,Analista Financeiro,eduardo.cardoso@cliente86.com.br,(65) 98802-4004,True
+146,86,Gabriela Cavalcanti,Analista Financeiro,gabriela.cavalcanti@cliente86.com.br,(65) 98928-8987,False
+147,86,Mariana Oliveira,Farmacêutico(a) Responsável,mariana.oliveira@cliente86.com.br,(65) 98231-6758,False
+148,87,Aline Alves,Farmacêutico(a) Responsável,aline.alves@cliente87.com.br,(11) 98820-7773,True
+149,87,Vanessa Mendes,Gerente de Compras,vanessa.mendes@cliente87.com.br,(11) 99122-3605,False
+150,88,Leonardo Costa,Setor de Empenhos e Financeiro,leonardo.costa@saude.goianiagoiania.gov.br,(61) 99957-7648,True
+151,89,Lucas Moura,Gerente de Compras,lucas.moura@cliente89.com.br,(51) 99353-3444,True
+152,89,Leonardo Alves,Analista Financeiro,leonardo.alves@cliente89.com.br,(51) 98798-8326,False
+153,89,Rodrigo Rodrigues,Analista Financeiro,rodrigo.rodrigues@cliente89.com.br,(51) 98613-5989,False
+154,90,Mariana Almeida,Farmacêutico(a) Responsável,mariana.almeida@cliente90.com.br,(62) 99438-7459,True
+155,91,Fábio Pereira,Analista Financeiro,fabio.pereira@cliente91.com.br,(81) 99787-3056,True
+156,92,Fábio Castro,Farmacêutico(a) CAF,fabio.castro@saude.salvadorsalvador.gov.br,(71) 99830-7974,True
+157,93,Vanessa Barbosa,Secretário(a) Adjunto de Saúde,vanessa.barbosa@saude.riojaneiro.gov.br,(31) 98551-7731,True
+158,94,Débora Ribeiro,Pregoeiro(a) / Licitações,debora.ribeiro@saude.maringamaringa.gov.br,(47) 99071-2449,True
+159,94,Vanessa Rocha,Pregoeiro(a) / Licitações,vanessa.rocha@saude.maringamaringa.gov.br,(47) 99400-9834,False
+160,94,Aline Mendes,Pregoeiro(a) / Licitações,aline.mendes@saude.maringamaringa.gov.br,(47) 99850-6628,False
+161,95,Felipe Santos,Secretário(a) Adjunto de Saúde,felipe.santos@saude.goianiagoiania.gov.br,(62) 99534-5981,True
+162,95,Eduardo Santos,Farmacêutico(a) CAF,eduardo.santos@saude.goianiagoiania.gov.br,(62) 99184-3770,False
+163,96,Priscila Castro,Analista Financeiro,priscila.castro@cliente96.com.br,(21) 98029-2827,True
+164,97,Amanda Mendes,Gerente de Compras,amanda.mendes@cliente97.com.br,(71) 99715-9125,True
+165,98,Sérgio Lima,Farmacêutico(a) CAF,sergio.lima@saude.londrinalondrina.gov.br,(47) 99528-9724,True
+166,99,Bruno Cardoso,Diretor(a) Administrativo,bruno.cardoso@cliente99.com.br,(11) 99305-6797,True
+167,99,Natália Mendes,Analista Financeiro,natalia.mendes@cliente99.com.br,(11) 98686-5429,False
+168,100,Letícia Araújo,Diretor(a) Administrativo,leticia.araujo@cliente100.com.br,(85) 98021-1138,True
+169,100,Rafael Silva,Farmacêutico(a) Responsável,rafael.silva@cliente100.com.br,(85) 98200-9605,False
+170,101,Tatiane Mendes,Comprador(a) Sênior,tatiane.mendes@cliente101.com.br,(51) 99450-2965,True
+171,101,Beatriz Castro,Diretor(a) Administrativo,beatriz.castro@cliente101.com.br,(51) 98266-7159,False
+172,101,Letícia Campos,Comprador(a) Sênior,leticia.campos@cliente101.com.br,(51) 99424-4018,False
+173,102,Felipe Moura,Pregoeiro(a) / Licitações,felipe.moura@saude.natalnatal.gov.br,(81) 98567-2022,True
+174,102,Daniel Carvalho,Setor de Empenhos e Financeiro,daniel.carvalho@saude.natalnatal.gov.br,(81) 98123-5230,False
+175,103,Eduardo Moura,Farmacêutico(a) Responsável,eduardo.moura@cliente103.com.br,(61) 98038-9154,True
+176,104,Sérgio Gomes,Farmacêutico(a) Responsável,sergio.gomes@cliente104.com.br,(31) 99728-2148,True
+177,104,Diego Silva,Farmacêutico(a) Responsável,diego.silva@cliente104.com.br,(31) 99954-8898,False
+178,104,Larissa Monteiro,Diretor(a) Administrativo,larissa.monteiro@cliente104.com.br,(31) 99914-6880,False
+179,105,Vinícius Barros,Coordenador(a) de Compras,vinicius.barros@saude.campogrande.gov.br,(62) 98361-1644,True
+180,106,Leonardo Silva,Comprador(a) Sênior,leonardo.silva@cliente106.com.br,(62) 98694-1918,True
+181,106,Gabriela Cavalcanti,Comprador(a) Sênior,gabriela.cavalcanti@cliente106.com.br,(62) 98830-2936,False
+182,107,Pedro Almeida,Gerente de Compras,pedro.almeida@cliente107.com.br,(51) 98029-3822,True
+183,108,Diego Oliveira,Gerente de Compras,diego.oliveira@cliente108.com.br,(65) 98872-6527,True
+184,109,Felipe Martins,Gerente de Compras,felipe.martins@cliente109.com.br,(51) 99895-1666,True
+185,109,Gustavo Souza,Diretor(a) Administrativo,gustavo.souza@cliente109.com.br,(51) 98770-3584,False
+186,110,Priscila Ribeiro,Farmacêutico(a) Responsável,priscila.ribeiro@cliente110.com.br,(41) 98843-4919,True
+187,111,Tatiane Nascimento,Pregoeiro(a) / Licitações,tatiane.nascimento@saude.cuiabacuiaba.gov.br,(62) 98396-2846,True
+188,111,Amanda Freitas,Farmacêutico(a) CAF,amanda.freitas@saude.cuiabacuiaba.gov.br,(62) 99018-3888,False
+189,112,Letícia Costa,Comprador(a) Sênior,leticia.costa@cliente112.com.br,(11) 98993-9436,True
+190,113,Fábio Castro,Gerente de Compras,fabio.castro@cliente113.com.br,(41) 98769-4615,True
+191,114,Henrique Nascimento,Gerente de Compras,henrique.nascimento@cliente114.com.br,(61) 98687-3084,True
+192,115,Felipe Monteiro,Secretário(a) Adjunto de Saúde,felipe.monteiro@saude.belohorizonte.gov.br,(19) 99751-4763,True
+193,115,Beatriz Gomes,Secretário(a) Adjunto de Saúde,beatriz.gomes@saude.belohorizonte.gov.br,(19) 99001-4546,False
+194,115,Sérgio Dias,Farmacêutico(a) CAF,sergio.dias@saude.belohorizonte.gov.br,(19) 98571-1237,False
+195,116,Sérgio Cavalcanti,Comprador(a) Sênior,sergio.cavalcanti@cliente116.com.br,(47) 98926-9114,True
+196,117,Débora Martins,Gerente de Compras,debora.martins@cliente117.com.br,(11) 99790-7641,True
+197,117,Letícia Cavalcanti,Analista Financeiro,leticia.cavalcanti@cliente117.com.br,(11) 99283-8607,False
+198,118,Ana Paula Ribeiro,Analista Financeiro,ana.ribeiro@cliente118.com.br,(65) 99818-1844,True
+199,118,Larissa Carvalho,Analista Financeiro,larissa.carvalho@cliente118.com.br,(65) 98953-1669,False
+200,118,Carla Fernandes,Gerente de Compras,carla.fernandes@cliente118.com.br,(65) 99327-2097,False
+201,119,Diego Araújo,Analista Financeiro,diego.araujo@cliente119.com.br,(65) 99838-5380,True
+202,120,Leonardo Mendes,Analista Financeiro,leonardo.mendes@cliente120.com.br,(21) 99638-2075,True
+203,120,Rodrigo Campos,Farmacêutico(a) Responsável,rodrigo.campos@cliente120.com.br,(21) 98178-2313,False
+204,121,Vinícius Gomes,Diretor(a) Administrativo,vinicius.gomes@cliente121.com.br,(41) 99908-3163,True
+205,121,Sérgio Fernandes,Farmacêutico(a) Responsável,sergio.fernandes@cliente121.com.br,(41) 98909-1351,False
+206,121,Vinícius Rodrigues,Comprador(a) Sênior,vinicius.rodrigues@cliente121.com.br,(41) 98045-4806,False
+207,122,Felipe Cavalcanti,Setor de Empenhos e Financeiro,felipe.cavalcanti@saude.belembelem.gov.br,(92) 98464-8933,True
+208,122,Carla Lima,Pregoeiro(a) / Licitações,carla.lima@saude.belembelem.gov.br,(92) 98303-6785,False
+209,122,Vinícius Martins,Coordenador(a) de Compras,vinicius.martins@saude.belembelem.gov.br,(92) 99266-3634,False
+210,123,Matheus Fernandes,Gerente de Compras,matheus.fernandes@cliente123.com.br,(11) 98763-8347,True
+211,124,Lucas Pinto,Secretário(a) Adjunto de Saúde,lucas.pinto@saude.riojaneiro.gov.br,(19) 99998-9313,True
+212,124,Gabriela Barros,Setor de Empenhos e Financeiro,gabriela.barros@saude.riojaneiro.gov.br,(19) 98970-5748,False
+213,124,Amanda Cavalcanti,Secretário(a) Adjunto de Saúde,amanda.cavalcanti@saude.riojaneiro.gov.br,(19) 99492-8243,False
+214,125,Beatriz Araújo,Pregoeiro(a) / Licitações,beatriz.araujo@saude.florianopolisflorianopolis.gov.br,(47) 99245-4197,True
+215,126,Matheus Mendes,Diretor(a) Administrativo,matheus.mendes@cliente126.com.br,(92) 99047-1918,True
+216,127,Fábio Cavalcanti,Farmacêutico(a) Responsável,fabio.cavalcanti@cliente127.com.br,(31) 98591-3683,True
+217,128,Priscila Gomes,Gerente de Compras,priscila.gomes@cliente128.com.br,(92) 99138-8571,True
+218,129,Amanda Nascimento,Setor de Empenhos e Financeiro,amanda.nascimento@saude.belembelem.gov.br,(91) 99957-8742,True
+219,130,Carla Monteiro,Farmacêutico(a) CAF,carla.monteiro@saude.campogrande.gov.br,(61) 99158-8144,True
+220,131,Ana Paula Lima,Analista Financeiro,ana.lima@cliente131.com.br,(21) 99084-2258,True
+221,132,Bruno Alves,Diretor(a) Administrativo,bruno.alves@cliente132.com.br,(21) 98720-3354,True
+222,132,Lucas Pereira,Diretor(a) Administrativo,lucas.pereira@cliente132.com.br,(21) 98576-7111,False
+223,133,Sérgio Fernandes,Analista Financeiro,sergio.fernandes@cliente133.com.br,(91) 99415-6940,True
+224,133,Gustavo Dias,Farmacêutico(a) Responsável,gustavo.dias@cliente133.com.br,(91) 99822-9570,False
+225,134,Larissa Oliveira,Pregoeiro(a) / Licitações,larissa.oliveira@saude.reciferecife.gov.br,(81) 99586-8934,True
+226,134,Natália Santos,Coordenador(a) de Compras,natalia.santos@saude.reciferecife.gov.br,(81) 98220-1537,False
+227,134,Ana Paula Rocha,Pregoeiro(a) / Licitações,ana.rocha@saude.reciferecife.gov.br,(81) 99860-5145,False
+228,135,Beatriz Pereira,Analista Financeiro,beatriz.pereira@cliente135.com.br,(61) 99943-6698,True
+229,135,Henrique Costa,Diretor(a) Administrativo,henrique.costa@cliente135.com.br,(61) 99599-4962,False
+230,136,Bruno Cardoso,Gerente de Compras,bruno.cardoso@cliente136.com.br,(51) 99885-9260,True
+231,137,Cláudia Moura,Analista Financeiro,claudia.moura@cliente137.com.br,(19) 99443-5723,True
+232,138,Diego Alves,Farmacêutico(a) Responsável,diego.alves@cliente138.com.br,(31) 98595-8011,True
+233,138,Rodrigo Castro,Comprador(a) Sênior,rodrigo.castro@cliente138.com.br,(31) 99832-8793,False
+234,138,Carla Costa,Comprador(a) Sênior,carla.costa@cliente138.com.br,(31) 99380-9055,False
+235,139,Bianca Souza,Coordenador(a) de Compras,bianca.souza@saude.florianopolisflorianopolis.gov.br,(51) 99716-7958,True
+236,140,Mariana Souza,Comprador(a) Sênior,mariana.souza@cliente140.com.br,(19) 99700-2117,True
+237,141,Cláudia Cavalcanti,Farmacêutico(a) CAF,claudia.cavalcanti@saude.joinvillejoinville.gov.br,(51) 98413-5809,True
+238,142,Letícia Alves,Setor de Empenhos e Financeiro,leticia.alves@saude.riojaneiro.gov.br,(11) 99811-3689,True
+239,143,Felipe Ribeiro,Pregoeiro(a) / Licitações,felipe.ribeiro@saude.goianiagoiania.gov.br,(62) 98801-5315,True
+240,143,Cláudia Monteiro,Farmacêutico(a) CAF,claudia.monteiro@saude.goianiagoiania.gov.br,(62) 99263-6779,False
+241,144,Henrique Santos,Coordenador(a) de Compras,henrique.santos@saude.curitibacuritiba.gov.br,(47) 98507-4844,True
+242,144,Aline Monteiro,Pregoeiro(a) / Licitações,aline.monteiro@saude.curitibacuritiba.gov.br,(47) 99864-2073,False
+243,144,Aline Souza,Setor de Empenhos e Financeiro,aline.souza@saude.curitibacuritiba.gov.br,(47) 98347-1322,False
+244,145,Daniel Monteiro,Farmacêutico(a) Responsável,daniel.monteiro@cliente145.com.br,(21) 98660-2601,True
+245,146,Ana Paula Lima,Diretor(a) Administrativo,ana.lima@cliente146.com.br,(21) 98823-4700,True
+246,147,Aline Gomes,Diretor(a) Administrativo,aline.gomes@cliente147.com.br,(62) 98641-4278,True
+247,147,Fábio Carvalho,Analista Financeiro,fabio.carvalho@cliente147.com.br,(62) 99279-9443,False
+248,148,Ana Paula Ribeiro,Gerente de Compras,ana.ribeiro@cliente148.com.br,(31) 98746-8577,True
+249,148,Amanda Almeida,Gerente de Compras,amanda.almeida@cliente148.com.br,(31) 99528-5919,False
+250,148,Natália Gomes,Analista Financeiro,natalia.gomes@cliente148.com.br,(31) 99761-2055,False
+251,149,Aline Martins,Farmacêutico(a) Responsável,aline.martins@cliente149.com.br,(71) 99146-8145,True
+252,150,Mariana Santos,Comprador(a) Sênior,mariana.santos@cliente150.com.br,(31) 98642-5882,True
+253,150,Rafael Campos,Farmacêutico(a) Responsável,rafael.campos@cliente150.com.br,(31) 99836-6954,False
+254,150,Beatriz Carvalho,Gerente de Compras,beatriz.carvalho@cliente150.com.br,(31) 98483-2833,False
+255,151,Gabriela Dias,Secretário(a) Adjunto de Saúde,gabriela.dias@saude.vitoriavitoria.gov.br,(21) 99509-7388,True
+256,151,Vanessa Cardoso,Farmacêutico(a) CAF,vanessa.cardoso@saude.vitoriavitoria.gov.br,(21) 98446-3363,False
+257,152,Natália Rocha,Gerente de Compras,natalia.rocha@cliente152.com.br,(62) 99972-5550,True
+258,152,Amanda Fernandes,Farmacêutico(a) Responsável,amanda.fernandes@cliente152.com.br,(62) 99465-7025,False
+259,152,Aline Silva,Diretor(a) Administrativo,aline.silva@cliente152.com.br,(62) 98071-1895,False
+260,153,Aline Rodrigues,Gerente de Compras,aline.rodrigues@cliente153.com.br,(19) 99875-8190,True
+261,154,Felipe Barbosa,Analista Financeiro,felipe.barbosa@cliente154.com.br,(71) 99036-2087,True
+262,154,Henrique Gomes,Diretor(a) Administrativo,henrique.gomes@cliente154.com.br,(71) 99493-9973,False
+263,155,Fábio Cavalcanti,Analista Financeiro,fabio.cavalcanti@cliente155.com.br,(19) 98924-8837,True
+264,156,Diego Cardoso,Comprador(a) Sênior,diego.cardoso@cliente156.com.br,(41) 99995-8576,True
+265,157,Lucas Barbosa,Diretor(a) Administrativo,lucas.barbosa@cliente157.com.br,(11) 98891-8433,True
+266,157,Cláudia Souza,Gerente de Compras,claudia.souza@cliente157.com.br,(11) 99461-4328,False
+267,157,Rodrigo Castro,Analista Financeiro,rodrigo.castro@cliente157.com.br,(11) 98589-9096,False
+268,158,Eduardo Almeida,Secretário(a) Adjunto de Saúde,eduardo.almeida@saude.ribeiraopreto.gov.br,(21) 98923-5068,True
+269,159,Rafael Souza,Diretor(a) Administrativo,rafael.souza@cliente159.com.br,(21) 98120-1853,True
+270,160,Carla Pereira,Secretário(a) Adjunto de Saúde,carla.pereira@saude.joaopessoa.gov.br,(81) 98084-3938,True
+271,161,Cláudia Castro,Analista Financeiro,claudia.castro@cliente161.com.br,(71) 99531-6907,True
+272,162,Ana Paula Rodrigues,Coordenador(a) de Compras,ana.rodrigues@saude.uberlandiauberlandia.gov.br,(31) 98111-4766,True
+273,162,Letícia Santos,Farmacêutico(a) CAF,leticia.santos@saude.uberlandiauberlandia.gov.br,(31) 98532-3679,False
+274,163,Felipe Pinto,Diretor(a) Administrativo,felipe.pinto@cliente163.com.br,(71) 99684-5469,True
+275,163,Tatiane Monteiro,Comprador(a) Sênior,tatiane.monteiro@cliente163.com.br,(71) 99077-3958,False
+276,163,Fábio Cardoso,Comprador(a) Sênior,fabio.cardoso@cliente163.com.br,(71) 98504-9161,False
+277,164,Débora Barros,Setor de Empenhos e Financeiro,debora.barros@saude.belembelem.gov.br,(92) 99216-1095,True
+278,164,Gabriela Santos,Secretário(a) Adjunto de Saúde,gabriela.santos@saude.belembelem.gov.br,(92) 99947-8423,False
+279,165,Eduardo Costa,Gerente de Compras,eduardo.costa@cliente165.com.br,(31) 99976-7535,True
+280,166,Gustavo Fernandes,Comprador(a) Sênior,gustavo.fernandes@cliente166.com.br,(62) 99704-7020,True
+281,166,Rodrigo Rocha,Farmacêutico(a) Responsável,rodrigo.rocha@cliente166.com.br,(62) 99813-7358,False
+282,167,Diego Barros,Gerente de Compras,diego.barros@cliente167.com.br,(47) 99906-9115,True
+283,167,Beatriz Lima,Farmacêutico(a) Responsável,beatriz.lima@cliente167.com.br,(47) 98895-2297,False
+284,168,Bruno Martins,Diretor(a) Administrativo,bruno.martins@cliente168.com.br,(47) 99664-5151,True
+285,168,Henrique Nascimento,Diretor(a) Administrativo,henrique.nascimento@cliente168.com.br,(47) 98167-9248,False
+286,169,Leonardo Mendes,Analista Financeiro,leonardo.mendes@cliente169.com.br,(47) 98699-4066,True
+287,169,Tatiane Costa,Comprador(a) Sênior,tatiane.costa@cliente169.com.br,(47) 99529-5248,False
+288,170,Aline Mendes,Secretário(a) Adjunto de Saúde,aline.mendes@saude.belohorizonte.gov.br,(31) 98738-7471,True
+289,170,Aline Oliveira,Coordenador(a) de Compras,aline.oliveira@saude.belohorizonte.gov.br,(31) 98276-1227,False
+290,171,Amanda Rocha,Farmacêutico(a) Responsável,amanda.rocha@cliente171.com.br,(47) 98044-2908,True
+291,172,Bruno Barros,Farmacêutico(a) Responsável,bruno.barros@cliente172.com.br,(11) 98851-9121,True
+292,173,Larissa Rocha,Diretor(a) Administrativo,larissa.rocha@cliente173.com.br,(62) 99922-6681,True
+293,174,Débora Pereira,Setor de Empenhos e Financeiro,debora.pereira@saude.uberlandiauberlandia.gov.br,(21) 99480-7395,True
+294,174,Fábio Dias,Setor de Empenhos e Financeiro,fabio.dias@saude.uberlandiauberlandia.gov.br,(21) 99630-8738,False
+295,175,Mariana Fernandes,Analista Financeiro,mariana.fernandes@cliente175.com.br,(11) 98731-3598,True
+296,176,Pedro Moura,Diretor(a) Administrativo,pedro.moura@cliente176.com.br,(21) 98547-3476,True
+297,176,Bruno Barbosa,Comprador(a) Sênior,bruno.barbosa@cliente176.com.br,(21) 99897-8173,False
+298,176,Débora Dias,Comprador(a) Sênior,debora.dias@cliente176.com.br,(21) 99996-2734,False
+299,177,Carla Araújo,Coordenador(a) de Compras,carla.araujo@saude.reciferecife.gov.br,(71) 98251-4307,True
+300,177,Leonardo Gomes,Pregoeiro(a) / Licitações,leonardo.gomes@saude.reciferecife.gov.br,(71) 98502-8760,False
+301,177,Gabriela Lima,Secretário(a) Adjunto de Saúde,gabriela.lima@saude.reciferecife.gov.br,(71) 98350-2396,False
+302,178,Débora Castro,Secretário(a) Adjunto de Saúde,debora.castro@saude.vitoriavitoria.gov.br,(31) 99627-6927,True
+303,179,Vinícius Gomes,Farmacêutico(a) CAF,vinicius.gomes@saude.salvadorsalvador.gov.br,(85) 99814-5986,True
+304,180,Pedro Alves,Analista Financeiro,pedro.alves@cliente180.com.br,(61) 98798-3064,True
+305,180,Vinícius Rodrigues,Comprador(a) Sênior,vinicius.rodrigues@cliente180.com.br,(61) 99047-6115,False
+306,180,Gabriela Moura,Gerente de Compras,gabriela.moura@cliente180.com.br,(61) 98047-1456,False
+307,181,Débora Araújo,Gerente de Compras,debora.araujo@cliente181.com.br,(11) 99649-9737,True
+308,182,Fábio Oliveira,Comprador(a) Sênior,fabio.oliveira@cliente182.com.br,(31) 98127-7961,True
+309,183,Gustavo Rocha,Farmacêutico(a) Responsável,gustavo.rocha@cliente183.com.br,(19) 98264-9408,True
+310,183,Larissa Barbosa,Gerente de Compras,larissa.barbosa@cliente183.com.br,(19) 98932-8755,False
+311,184,Carla Lima,Setor de Empenhos e Financeiro,carla.lima@saude.florianopolisflorianopolis.gov.br,(41) 98621-5816,True
+312,184,Cláudia Silva,Coordenador(a) de Compras,claudia.silva@saude.florianopolisflorianopolis.gov.br,(41) 98291-7910,False
+313,185,Sérgio Monteiro,Setor de Empenhos e Financeiro,sergio.monteiro@saude.uberlandiauberlandia.gov.br,(31) 99158-8411,True
+314,185,Gabriela Cavalcanti,Farmacêutico(a) CAF,gabriela.cavalcanti@saude.uberlandiauberlandia.gov.br,(31) 98973-3175,False
+315,185,Gustavo Ribeiro,Farmacêutico(a) CAF,gustavo.ribeiro@saude.uberlandiauberlandia.gov.br,(31) 99559-8371,False
+316,186,Mariana Monteiro,Analista Financeiro,mariana.monteiro@cliente186.com.br,(61) 99149-3028,True
+317,186,Beatriz Rodrigues,Diretor(a) Administrativo,beatriz.rodrigues@cliente186.com.br,(61) 99109-1866,False
+318,187,Gabriela Gomes,Gerente de Compras,gabriela.gomes@cliente187.com.br,(61) 98849-1394,True
+319,187,Matheus Carvalho,Analista Financeiro,matheus.carvalho@cliente187.com.br,(61) 98186-2878,False
+320,187,Bruno Alves,Gerente de Compras,bruno.alves@cliente187.com.br,(61) 98584-3359,False
+321,188,Aline Carvalho,Comprador(a) Sênior,aline.carvalho@cliente188.com.br,(41) 98655-3334,True
+322,189,Daniel Souza,Setor de Empenhos e Financeiro,daniel.souza@saude.florianopolisflorianopolis.gov.br,(47) 98124-6215,True
+323,189,Débora Alves,Farmacêutico(a) CAF,debora.alves@saude.florianopolisflorianopolis.gov.br,(47) 98134-8932,False
+324,190,Fábio Martins,Pregoeiro(a) / Licitações,fabio.martins@saude.salvadorsalvador.gov.br,(81) 99733-9199,True
+325,190,Tatiane Cavalcanti,Coordenador(a) de Compras,tatiane.cavalcanti@saude.salvadorsalvador.gov.br,(81) 98764-9854,False
+326,191,Tatiane Monteiro,Secretário(a) Adjunto de Saúde,tatiane.monteiro@saude.uberlandiauberlandia.gov.br,(21) 98576-1745,True
+327,192,Matheus Campos,Setor de Empenhos e Financeiro,matheus.campos@saude.belembelem.gov.br,(91) 99300-5282,True
+328,192,Leonardo Nascimento,Coordenador(a) de Compras,leonardo.nascimento@saude.belembelem.gov.br,(91) 99356-6269,False
+329,192,Gabriela Rodrigues,Farmacêutico(a) CAF,gabriela.rodrigues@saude.belembelem.gov.br,(91) 99964-6381,False
+330,193,Rafael Alves,Comprador(a) Sênior,rafael.alves@cliente193.com.br,(51) 99827-8293,True
+331,193,Larissa Fernandes,Farmacêutico(a) Responsável,larissa.fernandes@cliente193.com.br,(51) 99694-6864,False
+332,194,Rodrigo Oliveira,Secretário(a) Adjunto de Saúde,rodrigo.oliveira@saude.belohorizonte.gov.br,(21) 99280-5967,True
+333,195,Rodrigo Freitas,Diretor(a) Administrativo,rodrigo.freitas@cliente195.com.br,(91) 99376-3875,True
+334,195,Rafael Monteiro,Gerente de Compras,rafael.monteiro@cliente195.com.br,(91) 99527-2065,False
+335,196,Ana Paula Castro,Setor de Empenhos e Financeiro,ana.castro@saude.curitibacuritiba.gov.br,(47) 98885-7666,True
+336,197,Lucas Carvalho,Coordenador(a) de Compras,lucas.carvalho@saude.palmaspalmas.gov.br,(92) 98685-2340,True
+337,197,Mariana Pinto,Coordenador(a) de Compras,mariana.pinto@saude.palmaspalmas.gov.br,(92) 99412-7943,False
+338,198,Leonardo Moura,Comprador(a) Sênior,leonardo.moura@cliente198.com.br,(11) 99280-8314,True
+339,198,Larissa Oliveira,Comprador(a) Sênior,larissa.oliveira@cliente198.com.br,(11) 99877-1546,False
+340,199,Ana Paula Lima,Farmacêutico(a) CAF,ana.lima@saude.londrinalondrina.gov.br,(41) 98822-2570,True
+341,200,Bruno Araújo,Pregoeiro(a) / Licitações,bruno.araujo@saude.curitibacuritiba.gov.br,(51) 98929-9474,True
+342,200,Gabriela Monteiro,Coordenador(a) de Compras,gabriela.monteiro@saude.curitibacuritiba.gov.br,(51) 98221-2682,False
+343,200,Lucas Mendes,Pregoeiro(a) / Licitações,lucas.mendes@saude.curitibacuritiba.gov.br,(51) 99214-4172,False
+344,201,Henrique Lima,Diretor(a) Administrativo,henrique.lima@cliente201.com.br,(51) 99812-9866,True
+345,201,Amanda Pereira,Farmacêutico(a) Responsável,amanda.pereira@cliente201.com.br,(51) 98632-6618,False
+346,202,Henrique Rodrigues,Coordenador(a) de Compras,henrique.rodrigues@saude.londrinalondrina.gov.br,(47) 99311-4297,True
+347,202,Rafael Araújo,Coordenador(a) de Compras,rafael.araujo@saude.londrinalondrina.gov.br,(47) 99367-8794,False
+348,202,Débora Mendes,Setor de Empenhos e Financeiro,debora.mendes@saude.londrinalondrina.gov.br,(47) 99744-6499,False
+349,203,Débora Mendes,Gerente de Compras,debora.mendes@cliente203.com.br,(71) 98489-8876,True
+350,204,Pedro Silva,Gerente de Compras,pedro.silva@cliente204.com.br,(62) 98405-5654,True
+351,204,Letícia Almeida,Analista Financeiro,leticia.almeida@cliente204.com.br,(62) 99472-3855,False
+352,205,Gabriela Cardoso,Gerente de Compras,gabriela.cardoso@cliente205.com.br,(11) 98624-8474,True
+353,205,Vanessa Fernandes,Analista Financeiro,vanessa.fernandes@cliente205.com.br,(11) 99353-3807,False
+354,206,Priscila Castro,Gerente de Compras,priscila.castro@cliente206.com.br,(61) 99743-9327,True
+355,207,Pedro Rodrigues,Gerente de Compras,pedro.rodrigues@cliente207.com.br,(31) 99832-4325,True
+356,208,Beatriz Lima,Farmacêutico(a) Responsável,beatriz.lima@cliente208.com.br,(19) 99062-6760,True
+357,208,Diego Monteiro,Comprador(a) Sênior,diego.monteiro@cliente208.com.br,(19) 98952-9392,False
+358,209,Eduardo Barros,Comprador(a) Sênior,eduardo.barros@cliente209.com.br,(71) 98735-2350,True
+359,210,Aline Pinto,Analista Financeiro,aline.pinto@cliente210.com.br,(21) 98390-3258,True
+360,210,Eduardo Silva,Analista Financeiro,eduardo.silva@cliente210.com.br,(21) 98577-6679,False
+361,211,Débora Araújo,Comprador(a) Sênior,debora.araujo@cliente211.com.br,(31) 98641-4077,True
+362,211,Natália Moura,Farmacêutico(a) Responsável,natalia.moura@cliente211.com.br,(31) 98429-8187,False
+363,212,Fábio Gomes,Farmacêutico(a) CAF,fabio.gomes@saude.ribeiraopreto.gov.br,(19) 99562-9808,True
+364,213,Rafael Alves,Farmacêutico(a) CAF,rafael.alves@saude.sorocabasorocaba.gov.br,(31) 98385-8778,True
+365,214,Rafael Cardoso,Farmacêutico(a) Responsável,rafael.cardoso@cliente214.com.br,(61) 98581-4373,True
+366,215,Gustavo Alves,Farmacêutico(a) Responsável,gustavo.alves@cliente215.com.br,(41) 98979-2126,True
+367,216,Débora Nascimento,Gerente de Compras,debora.nascimento@cliente216.com.br,(85) 98015-3337,True
+368,216,Leonardo Oliveira,Farmacêutico(a) Responsável,leonardo.oliveira@cliente216.com.br,(85) 99238-5044,False
+369,217,Aline Carvalho,Diretor(a) Administrativo,aline.carvalho@cliente217.com.br,(51) 99686-3869,True
+370,217,Fábio Almeida,Gerente de Compras,fabio.almeida@cliente217.com.br,(51) 99843-8079,False
+371,218,Tatiane Cardoso,Farmacêutico(a) CAF,tatiane.cardoso@saude.saopaulo.gov.br,(11) 98842-2986,True
+372,219,Eduardo Souza,Gerente de Compras,eduardo.souza@cliente219.com.br,(71) 98669-8606,True
+373,220,Bruno Costa,Analista Financeiro,bruno.costa@cliente220.com.br,(11) 98254-9759,True
+374,221,Bruno Carvalho,Analista Financeiro,bruno.carvalho@cliente221.com.br,(51) 98909-1858,True
+375,221,Lucas Santos,Farmacêutico(a) Responsável,lucas.santos@cliente221.com.br,(51) 99571-4305,False
+376,222,Felipe Pinto,Coordenador(a) de Compras,felipe.pinto@saude.salvadorsalvador.gov.br,(85) 98090-7810,True
+377,222,Bruno Dias,Setor de Empenhos e Financeiro,bruno.dias@saude.salvadorsalvador.gov.br,(85) 98660-4105,False
+378,223,Tatiane Martins,Gerente de Compras,tatiane.martins@cliente223.com.br,(31) 98135-5562,True
+379,224,Eduardo Souza,Diretor(a) Administrativo,eduardo.souza@cliente224.com.br,(19) 98664-7366,True
+380,224,Gustavo Araújo,Gerente de Compras,gustavo.araujo@cliente224.com.br,(19) 99301-6209,False
+381,225,Ana Paula Pereira,Setor de Empenhos e Financeiro,ana.pereira@saude.florianopolisflorianopolis.gov.br,(41) 99021-5859,True
+382,226,Pedro Ribeiro,Farmacêutico(a) CAF,pedro.ribeiro@saude.cuiabacuiaba.gov.br,(65) 99327-5726,True
+383,227,Rafael Rodrigues,Pregoeiro(a) / Licitações,rafael.rodrigues@saude.vitoriavitoria.gov.br,(31) 99299-3318,True
+384,228,Priscila Castro,Farmacêutico(a) Responsável,priscila.castro@cliente228.com.br,(19) 98163-6891,True
+385,228,Bianca Carvalho,Gerente de Compras,bianca.carvalho@cliente228.com.br,(19) 98964-8231,False
+386,229,Letícia Nascimento,Farmacêutico(a) CAF,leticia.nascimento@saude.niteroiniteroi.gov.br,(19) 98949-6011,True
+387,229,Débora Lima,Farmacêutico(a) CAF,debora.lima@saude.niteroiniteroi.gov.br,(19) 99151-8878,False
+388,230,Fábio Carvalho,Setor de Empenhos e Financeiro,fabio.carvalho@saude.curitibacuritiba.gov.br,(47) 98786-9020,True
+389,231,Henrique Ribeiro,Farmacêutico(a) Responsável,henrique.ribeiro@cliente231.com.br,(65) 99300-7032,True
+390,231,Ana Paula Barros,Farmacêutico(a) Responsável,ana.barros@cliente231.com.br,(65) 99897-7947,False
+391,232,Lucas Souza,Comprador(a) Sênior,lucas.souza@cliente232.com.br,(71) 99319-7297,True
+392,232,Bianca Barbosa,Diretor(a) Administrativo,bianca.barbosa@cliente232.com.br,(71) 99995-2316,False
+393,232,Rodrigo Campos,Farmacêutico(a) Responsável,rodrigo.campos@cliente232.com.br,(71) 98339-7993,False
+394,233,Bruno Barros,Secretário(a) Adjunto de Saúde,bruno.barros@saude.goianiagoiania.gov.br,(61) 99590-6642,True
+395,233,Amanda Nascimento,Coordenador(a) de Compras,amanda.nascimento@saude.goianiagoiania.gov.br,(61) 99904-7520,False
+396,233,Aline Silva,Coordenador(a) de Compras,aline.silva@saude.goianiagoiania.gov.br,(61) 99671-9056,False
+397,234,Cláudia Costa,Secretário(a) Adjunto de Saúde,claudia.costa@saude.fortalezafortaleza.gov.br,(71) 99942-2806,True
+398,234,Leonardo Monteiro,Coordenador(a) de Compras,leonardo.monteiro@saude.fortalezafortaleza.gov.br,(71) 98380-4292,False
+399,235,Larissa Nascimento,Pregoeiro(a) / Licitações,larissa.nascimento@saude.belohorizonte.gov.br,(31) 98700-1486,True
+400,236,Daniel Mendes,Diretor(a) Administrativo,daniel.mendes@cliente236.com.br,(71) 99970-5355,True
+401,237,Gustavo Silva,Diretor(a) Administrativo,gustavo.silva@cliente237.com.br,(31) 98251-9693,True
+402,237,Priscila Barbosa,Gerente de Compras,priscila.barbosa@cliente237.com.br,(31) 98754-8404,False
+403,237,Sérgio Ribeiro,Farmacêutico(a) Responsável,sergio.ribeiro@cliente237.com.br,(31) 99352-4079,False
+404,238,Beatriz Fernandes,Farmacêutico(a) Responsável,beatriz.fernandes@cliente238.com.br,(85) 99923-8800,True
+405,239,Vanessa Rodrigues,Gerente de Compras,vanessa.rodrigues@cliente239.com.br,(91) 99542-2465,True
+406,240,Cláudia Oliveira,Analista Financeiro,claudia.oliveira@cliente240.com.br,(19) 99785-4666,True
+407,241,Daniel Monteiro,Comprador(a) Sênior,daniel.monteiro@cliente241.com.br,(62) 98636-2013,True
+408,242,Lucas Alves,Farmacêutico(a) CAF,lucas.alves@saude.joaopessoa.gov.br,(81) 98647-3370,True
+409,243,Priscila Castro,Secretário(a) Adjunto de Saúde,priscila.castro@saude.joaopessoa.gov.br,(71) 98979-4534,True
+410,243,Cláudia Lima,Farmacêutico(a) CAF,claudia.lima@saude.joaopessoa.gov.br,(71) 98120-6458,False
+411,243,Amanda Dias,Coordenador(a) de Compras,amanda.dias@saude.joaopessoa.gov.br,(71) 99736-4687,False
+412,244,Vinícius Barbosa,Gerente de Compras,vinicius.barbosa@cliente244.com.br,(21) 99435-9978,True
+413,245,Vinícius Campos,Coordenador(a) de Compras,vinicius.campos@saude.manausmanaus.gov.br,(92) 98429-4573,True
+414,246,Letícia Santos,Pregoeiro(a) / Licitações,leticia.santos@saude.salvadorsalvador.gov.br,(81) 99055-6545,True
+415,247,Beatriz Moura,Farmacêutico(a) Responsável,beatriz.moura@cliente247.com.br,(31) 99771-7260,True
+416,247,Priscila Barros,Farmacêutico(a) Responsável,priscila.barros@cliente247.com.br,(31) 98752-1190,False
+417,248,Bruno Cavalcanti,Secretário(a) Adjunto de Saúde,bruno.cavalcanti@saude.vitoriavitoria.gov.br,(21) 98370-7290,True
+418,248,Sérgio Barros,Farmacêutico(a) CAF,sergio.barros@saude.vitoriavitoria.gov.br,(21) 98611-3051,False
+419,249,Rafael Ribeiro,Secretário(a) Adjunto de Saúde,rafael.ribeiro@saude.curitibacuritiba.gov.br,(47) 99103-3033,True
+420,249,Tatiane Freitas,Pregoeiro(a) / Licitações,tatiane.freitas@saude.curitibacuritiba.gov.br,(47) 98370-3948,False
+421,250,Aline Fernandes,Diretor(a) Administrativo,aline.fernandes@cliente250.com.br,(41) 98351-7931,True
+422,251,Pedro Rodrigues,Coordenador(a) de Compras,pedro.rodrigues@saude.santossantos.gov.br,(19) 98613-4526,True
+423,251,Gustavo Mendes,Secretário(a) Adjunto de Saúde,gustavo.mendes@saude.santossantos.gov.br,(19) 98442-6882,False
+424,252,Amanda Alves,Gerente de Compras,amanda.alves@cliente252.com.br,(65) 98144-5413,True
+425,252,Rodrigo Barbosa,Analista Financeiro,rodrigo.barbosa@cliente252.com.br,(65) 99154-9379,False
+426,253,Fábio Oliveira,Analista Financeiro,fabio.oliveira@cliente253.com.br,(51) 99311-2457,True
+427,254,Larissa Costa,Secretário(a) Adjunto de Saúde,larissa.costa@saude.campinascampinas.gov.br,(11) 99491-6022,True
+428,255,Matheus Moura,Farmacêutico(a) CAF,matheus.moura@saude.manausmanaus.gov.br,(91) 98370-6655,True
+429,255,Bianca Rocha,Secretário(a) Adjunto de Saúde,bianca.rocha@saude.manausmanaus.gov.br,(91) 98261-5244,False
+430,255,Lucas Freitas,Secretário(a) Adjunto de Saúde,lucas.freitas@saude.manausmanaus.gov.br,(91) 99460-3547,False
+431,256,Natália Ribeiro,Gerente de Compras,natalia.ribeiro@cliente256.com.br,(81) 98625-2424,True
+432,256,Aline Gomes,Analista Financeiro,aline.gomes@cliente256.com.br,(81) 99731-2476,False
+433,257,Gustavo Rocha,Farmacêutico(a) Responsável,gustavo.rocha@cliente257.com.br,(47) 99054-9722,True
+434,257,Larissa Carvalho,Comprador(a) Sênior,larissa.carvalho@cliente257.com.br,(47) 99262-4115,False
+435,257,Lucas Barbosa,Farmacêutico(a) Responsável,lucas.barbosa@cliente257.com.br,(47) 99438-9754,False
+436,258,Cláudia Carvalho,Gerente de Compras,claudia.carvalho@cliente258.com.br,(47) 98764-2855,True
+437,258,Gabriela Cardoso,Gerente de Compras,gabriela.cardoso@cliente258.com.br,(47) 99703-9832,False
+438,258,Larissa Lima,Analista Financeiro,larissa.lima@cliente258.com.br,(47) 98989-5809,False
+439,259,Débora Araújo,Analista Financeiro,debora.araujo@cliente259.com.br,(61) 98724-2755,True
+440,260,Lucas Pereira,Analista Financeiro,lucas.pereira@cliente260.com.br,(31) 98463-8711,True
+441,261,Gustavo Fernandes,Farmacêutico(a) Responsável,gustavo.fernandes@cliente261.com.br,(71) 98011-6885,True
+442,261,Rodrigo Souza,Gerente de Compras,rodrigo.souza@cliente261.com.br,(71) 98583-1659,False
+443,262,Matheus Moura,Farmacêutico(a) CAF,matheus.moura@saude.uberlandiauberlandia.gov.br,(19) 99027-7370,True
+444,263,Lucas Gomes,Farmacêutico(a) Responsável,lucas.gomes@cliente263.com.br,(51) 98592-5623,True
+445,263,Cláudia Oliveira,Farmacêutico(a) Responsável,claudia.oliveira@cliente263.com.br,(51) 98507-3498,False
+446,263,Letícia Almeida,Analista Financeiro,leticia.almeida@cliente263.com.br,(51) 99570-2884,False
+447,264,Amanda Gomes,Comprador(a) Sênior,amanda.gomes@cliente264.com.br,(91) 99262-4270,True
+448,265,Ana Paula Lima,Comprador(a) Sênior,ana.lima@cliente265.com.br,(62) 98551-6956,True
+449,266,Sérgio Nascimento,Secretário(a) Adjunto de Saúde,sergio.nascimento@saude.portoalegre.gov.br,(47) 98206-8059,True
+450,267,Carla Almeida,Analista Financeiro,carla.almeida@cliente267.com.br,(81) 98430-7292,True
+451,268,Aline Pinto,Farmacêutico(a) Responsável,aline.pinto@cliente268.com.br,(92) 99558-4309,True
+452,269,Larissa Cardoso,Farmacêutico(a) Responsável,larissa.cardoso@cliente269.com.br,(81) 98138-8910,True
+453,269,Fábio Ribeiro,Diretor(a) Administrativo,fabio.ribeiro@cliente269.com.br,(81) 99619-1358,False
+454,269,Felipe Mendes,Analista Financeiro,felipe.mendes@cliente269.com.br,(81) 99426-3112,False
+455,270,Bianca Mendes,Setor de Empenhos e Financeiro,bianca.mendes@saude.manausmanaus.gov.br,(92) 98423-4015,True
+456,271,Larissa Costa,Gerente de Compras,larissa.costa@cliente271.com.br,(85) 98093-9741,True
+457,271,Vanessa Lima,Comprador(a) Sênior,vanessa.lima@cliente271.com.br,(85) 99309-3427,False
+458,272,Ana Paula Barros,Pregoeiro(a) / Licitações,ana.barros@saude.palmaspalmas.gov.br,(92) 99687-6824,True
+459,272,Diego Pinto,Setor de Empenhos e Financeiro,diego.pinto@saude.palmaspalmas.gov.br,(92) 98361-5194,False
+460,273,Letícia Dias,Gerente de Compras,leticia.dias@cliente273.com.br,(81) 98386-9036,True
+461,274,Bruno Carvalho,Farmacêutico(a) Responsável,bruno.carvalho@cliente274.com.br,(61) 98042-2802,True
+462,274,Lucas Moura,Comprador(a) Sênior,lucas.moura@cliente274.com.br,(61) 98270-5068,False
+463,275,Aline Araújo,Farmacêutico(a) CAF,aline.araujo@saude.caxiassul.gov.br,(41) 98316-4994,True
+464,276,Mariana Almeida,Farmacêutico(a) Responsável,mariana.almeida@cliente276.com.br,(61) 98789-3414,True
+465,277,Henrique Oliveira,Secretário(a) Adjunto de Saúde,henrique.oliveira@saude.belembelem.gov.br,(92) 98683-2939,True
+466,278,Vinícius Fernandes,Comprador(a) Sênior,vinicius.fernandes@cliente278.com.br,(21) 98555-9179,True
+467,278,Carla Cardoso,Analista Financeiro,carla.cardoso@cliente278.com.br,(21) 99660-2251,False
+468,278,Lucas Castro,Gerente de Compras,lucas.castro@cliente278.com.br,(21) 99592-3401,False
+469,279,Letícia Moura,Farmacêutico(a) Responsável,leticia.moura@cliente279.com.br,(61) 98722-6231,True
+470,280,Diego Carvalho,Comprador(a) Sênior,diego.carvalho@cliente280.com.br,(47) 99189-7911,True
+471,280,Diego Barbosa,Comprador(a) Sênior,diego.barbosa@cliente280.com.br,(47) 98481-6926,False
+472,281,Vinícius Martins,Coordenador(a) de Compras,vinicius.martins@saude.florianopolisflorianopolis.gov.br,(41) 99710-7898,True
+473,282,Ana Paula Barbosa,Pregoeiro(a) / Licitações,ana.barbosa@saude.reciferecife.gov.br,(81) 99357-2208,True
+474,282,Sérgio Dias,Secretário(a) Adjunto de Saúde,sergio.dias@saude.reciferecife.gov.br,(81) 99782-3591,False
+475,282,Mariana Pereira,Setor de Empenhos e Financeiro,mariana.pereira@saude.reciferecife.gov.br,(81) 98289-2294,False
+476,283,Leonardo Cavalcanti,Comprador(a) Sênior,leonardo.cavalcanti@cliente283.com.br,(81) 98587-2822,True
+477,284,Aline Barbosa,Gerente de Compras,aline.barbosa@cliente284.com.br,(92) 98867-3569,True
+478,284,Priscila Oliveira,Diretor(a) Administrativo,priscila.oliveira@cliente284.com.br,(92) 98773-3050,False
+479,285,Priscila Souza,Pregoeiro(a) / Licitações,priscila.souza@saude.riojaneiro.gov.br,(19) 98159-6942,True
+480,285,Gabriela Silva,Coordenador(a) de Compras,gabriela.silva@saude.riojaneiro.gov.br,(19) 98577-3666,False
+481,286,Beatriz Monteiro,Secretário(a) Adjunto de Saúde,beatriz.monteiro@saude.ribeiraopreto.gov.br,(21) 98091-8926,True
+482,287,Bianca Pinto,Setor de Empenhos e Financeiro,bianca.pinto@saude.natalnatal.gov.br,(81) 99994-3122,True
+483,287,Bruno Araújo,Farmacêutico(a) CAF,bruno.araujo@saude.natalnatal.gov.br,(81) 99836-9250,False
+484,288,Beatriz Barbosa,Gerente de Compras,beatriz.barbosa@cliente288.com.br,(65) 99811-4533,True
+485,289,Amanda Monteiro,Farmacêutico(a) Responsável,amanda.monteiro@cliente289.com.br,(91) 98199-1244,True
+486,290,Rafael Costa,Farmacêutico(a) Responsável,rafael.costa@cliente290.com.br,(41) 98528-8753,True
+487,291,Ana Paula Pinto,Coordenador(a) de Compras,ana.pinto@saude.sorocabasorocaba.gov.br,(11) 99433-1130,True
+488,292,Débora Barros,Diretor(a) Administrativo,debora.barros@cliente292.com.br,(92) 99843-8616,True
+489,293,Larissa Nascimento,Farmacêutico(a) Responsável,larissa.nascimento@cliente293.com.br,(31) 98078-9930,True
+490,294,Ana Paula Rodrigues,Comprador(a) Sênior,ana.rodrigues@cliente294.com.br,(61) 99951-7929,True
+491,294,Priscila Nascimento,Gerente de Compras,priscila.nascimento@cliente294.com.br,(61) 98171-3322,False
+492,294,Rafael Nascimento,Farmacêutico(a) Responsável,rafael.nascimento@cliente294.com.br,(61) 98167-5887,False
+493,295,Felipe Barbosa,Farmacêutico(a) CAF,felipe.barbosa@saude.sorocabasorocaba.gov.br,(31) 98726-7375,True
+494,296,Eduardo Ribeiro,Pregoeiro(a) / Licitações,eduardo.ribeiro@saude.joinvillejoinville.gov.br,(47) 98922-3059,True
+495,296,Leonardo Barros,Secretário(a) Adjunto de Saúde,leonardo.barros@saude.joinvillejoinville.gov.br,(47) 98199-1597,False
+496,296,Tatiane Pinto,Coordenador(a) de Compras,tatiane.pinto@saude.joinvillejoinville.gov.br,(47) 98860-9947,False
+497,297,Fábio Gomes,Analista Financeiro,fabio.gomes@cliente297.com.br,(31) 98721-9887,True
+498,298,Natália Barros,Analista Financeiro,natalia.barros@cliente298.com.br,(51) 99437-2625,True
+499,298,Beatriz Cavalcanti,Comprador(a) Sênior,beatriz.cavalcanti@cliente298.com.br,(51) 98183-1269,False
+500,299,Vinícius Castro,Farmacêutico(a) CAF,vinicius.castro@saude.brasiliabrasilia.gov.br,(65) 98433-4651,True
+501,299,Débora Alves,Farmacêutico(a) CAF,debora.alves@saude.brasiliabrasilia.gov.br,(65) 98234-4204,False
+502,300,Pedro Silva,Comprador(a) Sênior,pedro.silva@cliente300.com.br,(92) 98314-7134,True

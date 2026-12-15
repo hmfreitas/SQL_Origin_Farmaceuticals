@@ -1,0 +1,11 @@
+id_representante,nome_completo,cpf,regiao_atuacao,telefone,email,comissao_percentual,data_contratacao,data_nascimento,ativo
+1,Carlos Eduardo Mendes,10433218196,Sul,(41) 99043-9085,carlos.mendes@originfarma.com.br,3.50,2020-03-15,1984-05-12,True
+2,Fernanda Oliveira Castro,00133890838,Sudeste,(11) 99547-1771,fernanda.castro@originfarma.com.br,4.00,2019-07-01,1987-11-23,True
+3,Ricardo Augusto Silveira,63794026542,Sudeste,(11) 98313-3621,ricardo.silveira@originfarma.com.br,3.75,2021-02-10,1982-08-04,True
+4,Juliana Martins Rocha,35116155940,Sul,(51) 98864-2040,juliana.rocha@originfarma.com.br,3.25,2021-09-01,1990-01-19,True
+5,Marcelo Henrique Souza,78161849593,Centro-Oeste,(62) 98781-8668,marcelo.souza@originfarma.com.br,4.20,2020-11-05,1985-06-30,True
+6,Patrícia Almeida Nogueira,10341316475,Nordeste,(85) 98514-1188,patricia.nogueira@originfarma.com.br,4.50,2022-01-17,1989-03-14,True
+7,André Luiz Ferreira,25534192832,Sudeste,(11) 99396-9797,andre.ferreira@originfarma.com.br,3.50,2022-06-01,1992-10-08,True
+8,Camila Beatriz Ribeiro,76483503056,Nordeste,(81) 99574-6573,camila.ribeiro@originfarma.com.br,4.00,2023-03-10,1993-07-25,True
+9,Thiago Pereira Barbosa,41395376724,Norte,(91) 98601-8123,thiago.barbosa@originfarma.com.br,5.00,2021-05-20,1986-12-02,False
+10,Renata Cristina Duarte,23884969653,Centro-Oeste,(61) 98929-1053,renata.duarte@originfarma.com.br,3.80,2024-02-01,1991-04-17,True

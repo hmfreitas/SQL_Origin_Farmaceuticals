@@ -1,0 +1,301 @@
+id_cliente,razao_social,nome_fantasia,cnpj,segmento,tipo_cliente,data_cadastro
+1,Drogarias Unidas Aliança Comércio de Medicamentos Ltda,Drogarias Unidas Aliança,01065133387262,B2B,Rede de Farmácias,2025-11-08
+2,Centro Hospitalar Plena Serviços Hospitalares Ltda,Centro Hospitalar Plena,47317810801326,B2B,Hospital Privado,2026-09-30
+3,Farmácias Bem-Estar Horizonte Comércio de Medicamentos Ltda,Farmácias Bem-Estar Horizonte,77360260647468,B2B,Rede de Farmácias,2025-09-06
+4,Secretaria de Saúde de Brasília (DF),SMS Brasília,72343098050097,B2G,Secretaria de Saúde,2023-07-08
+5,Rede Farma Progresso Comércio de Medicamentos Ltda,Rede Farma Progresso,88208121913619,B2B,Rede de Farmácias,2025-12-20
+6,Hospital Regional Público de Curitiba,HRP Curitiba,39909169985435,B2G,Hospital Público,2024-09-15
+7,Farmácia Popular Norte Comércio de Medicamentos Ltda,Farmácia Popular Norte,34624751079911,B2B,Rede de Farmácias,2021-10-07
+8,Município de Florianópolis - Fundo Municipal de Saúde,FMS Florianópolis,83842513542784,B2G,Prefeitura Municipal,2025-04-30
+9,Hospital Regional Público de Porto Alegre,,98084124118244,B2G,Hospital Público,2021-01-31
+10,Farmácias Bem-Estar Mônica Comércio de Medicamentos Ltda,Farmácias Bem-Estar Mônica,93534874016400,B2B,Rede de Farmácias,2023-10-29
+11,Clínica Integrada União Assistência Médica S/S,Clínica Integrada União,52427868011280,B2B,Clínica Médica,2025-11-28
+12,Hospital Santa Progresso Serviços Hospitalares Ltda,Hospital Santa Progresso,59826204505331,B2B,Hospital Privado,2022-08-03
+13,Rede Farma Helena Comércio de Medicamentos Ltda,Rede Farma Helena,58692322602563,B2B,Rede de Farmácias,2024-04-05
+14,Farmácia Popular Progresso Comércio de Medicamentos Ltda,Farmácia Popular Progresso,42160733754330,B2B,Rede de Farmácias,2024-06-06
+15,Farmácia Popular Excelência Comércio de Medicamentos Ltda,Farmácia Popular Excelência,36541458685014,B2B,Rede de Farmácias,2026-06-18
+16,Município de Santos - Fundo Municipal de Saúde,FMS Santos,29401965569816,B2G,Prefeitura Municipal,2025-05-27
+17,Hospital Vida Vital Serviços Hospitalares Ltda,Hospital Vida Vital,93406088356159,B2B,Hospital Privado,2026-06-21
+18,Clínica Integrada Aliança Assistência Médica S/S,Clínica Integrada Aliança,51484656482366,B2B,Clínica Médica,2025-03-31
+19,Centro Hospitalar Saúde Serviços Hospitalares Ltda,Centro Hospitalar Saúde,29946804436995,B2B,Hospital Privado,2023-02-05
+20,Centro Hospitalar Lucas Serviços Hospitalares Ltda,Centro Hospitalar Lucas,77738721489513,B2B,Hospital Privado,2022-10-22
+21,Hospital Regional Público de Sorocaba,,43320037917693,B2G,Hospital Público,2026-02-01
+22,HospFarma Clara Distribuidora Farmacêutica S.A.,HospFarma Clara,67632016328708,B2B,Distribuidora,2022-06-18
+23,Hospital Santa Saúde Serviços Hospitalares Ltda,Hospital Santa Saúde,31727889579868,B2B,Hospital Privado,2025-08-01
+24,VitaMed Logística Camilo Distribuidora Farmacêutica S.A.,VitaMed Logística Camilo,72774348734714,B2B,Distribuidora,2024-02-03
+25,Drogarias Unidas Saúde Comércio de Medicamentos Ltda,Drogarias Unidas Saúde,34558122362316,B2B,Rede de Farmácias,2022-05-03
+26,VitaMed Logística Vanguarda Distribuidora Farmacêutica S.A.,VitaMed Logística Vanguarda,65876036690967,B2B,Distribuidora,2025-04-24
+27,Clínica Integrada Rafael Assistência Médica S/S,Clínica Integrada Rafael,05466889373467,B2B,Clínica Médica,2021-05-28
+28,Município de Brasília - Fundo Municipal de Saúde,FMS Brasília,06562729806990,B2G,Prefeitura Municipal,2024-11-26
+29,HospFarma Esperança Distribuidora Farmacêutica S.A.,HospFarma Esperança,16272046537556,B2B,Distribuidora,2024-10-24
+30,Secretaria de Saúde de Vitória (ES),,46417080531003,B2G,Secretaria de Saúde,2021-02-09
+31,Instituto Médico Mônica Assistência Médica S/S,Instituto Médico Mônica,30923271937452,B2B,Clínica Médica,2023-02-18
+32,Hospital Regional Público de Palmas,HRP Palmas,99124190496631,B2G,Hospital Público,2024-01-31
+33,Hospital Vida Mônica Serviços Hospitalares Ltda,Hospital Vida Mônica,93149190586518,B2B,Hospital Privado,2023-11-30
+34,PharmaSul Helena Distribuidora Farmacêutica S.A.,PharmaSul Helena,50671657262849,B2B,Distribuidora,2022-06-22
+35,Instituto Médico Lucas Assistência Médica S/S,Instituto Médico Lucas,87769453147379,B2B,Clínica Médica,2021-07-15
+36,Farmácias Bem-Estar Rafael Comércio de Medicamentos Ltda,Farmácias Bem-Estar Rafael,96507527354549,B2B,Rede de Farmácias,2023-03-26
+37,Rede Farma Vanguarda Comércio de Medicamentos Ltda,Rede Farma Vanguarda,48083136783777,B2B,Rede de Farmácias,2024-07-21
+38,Hospital Albert Moderna Serviços Hospitalares Ltda,Hospital Albert Moderna,01436349578856,B2B,Hospital Privado,2022-01-27
+39,Município de Belo Horizonte - Fundo Municipal de Saúde,FMS Belo Horizonte,85574443135182,B2G,Prefeitura Municipal,2022-06-02
+40,Policlínica Esperança Assistência Médica S/S,Policlínica Esperança,33749894134352,B2B,Clínica Médica,2025-12-15
+41,Drogaria Moderna Comércio de Medicamentos Ltda,Drogaria Moderna,40824008427109,B2B,Rede de Farmácias,2024-04-14
+42,Hospital Vida Helena Serviços Hospitalares Ltda,Hospital Vida Helena,47775204711671,B2B,Hospital Privado,2021-10-08
+43,Município de Fortaleza - Fundo Municipal de Saúde,,90229413186999,B2G,Prefeitura Municipal,2021-02-03
+44,BioFarma Distribuição Prime Distribuidora Farmacêutica S.A.,BioFarma Distribuição Prime,38677496499091,B2B,Distribuidora,2023-02-27
+45,Município de Fortaleza - Fundo Municipal de Saúde,FMS Fortaleza,33412328120679,B2G,Prefeitura Municipal,2022-05-16
+46,HospFarma Saúde Distribuidora Farmacêutica S.A.,HospFarma Saúde,74034471349361,B2B,Distribuidora,2021-02-06
+47,Hospital São Plena Serviços Hospitalares Ltda,Hospital São Plena,83242102499471,B2B,Hospital Privado,2022-03-16
+48,Centro Hospitalar Moderna Serviços Hospitalares Ltda,Centro Hospitalar Moderna,74648877190659,B2B,Hospital Privado,2026-04-03
+49,Município de Natal - Fundo Municipal de Saúde,,40139904902787,B2G,Prefeitura Municipal,2023-09-06
+50,Hospital Albert Aurora Serviços Hospitalares Ltda,Hospital Albert Aurora,42967175655125,B2B,Hospital Privado,2022-02-09
+51,Hospital Regional Público de Londrina,HRP Londrina,67468071545168,B2G,Hospital Público,2025-01-18
+52,Hospital São Moderna Serviços Hospitalares Ltda,Hospital São Moderna,08760385977034,B2B,Hospital Privado,2022-02-02
+53,Centro Clínico Sul Assistência Médica S/S,Centro Clínico Sul,82477109324808,B2B,Clínica Médica,2022-10-10
+54,Hospital Regional Público de Ribeirão Preto,HRP Ribeirão Preto,61317127484677,B2G,Hospital Público,2021-03-08
+55,Município de São Paulo - Fundo Municipal de Saúde,,37826398214658,B2G,Prefeitura Municipal,2023-08-13
+56,Policlínica Norte Assistência Médica S/S,Policlínica Norte,40449972787558,B2B,Clínica Médica,2024-10-01
+57,Secretaria de Saúde de Rio de Janeiro (RJ),SMS Rio de Janeiro,86753396360576,B2G,Secretaria de Saúde,2025-12-31
+58,Instituto Médico Gabriel Assistência Médica S/S,Instituto Médico Gabriel,62702895171870,B2B,Clínica Médica,2026-08-18
+59,Município de Goiânia - Fundo Municipal de Saúde,,26217459615865,B2G,Prefeitura Municipal,2022-01-02
+60,Município de Caxias do Sul - Fundo Municipal de Saúde,FMS Caxias do Sul,78091343161172,B2G,Prefeitura Municipal,2025-03-12
+61,Centro Hospitalar Esperança Serviços Hospitalares Ltda,Centro Hospitalar Esperança,40050455623869,B2B,Hospital Privado,2023-05-18
+62,Secretaria de Saúde de Maringá (PR),SMS Maringá,22219693792374,B2G,Secretaria de Saúde,2025-05-11
+63,Hospital Regional Público de Ribeirão Preto,HRP Ribeirão Preto,74074821759464,B2G,Hospital Público,2024-09-28
+64,Município de Curitiba - Fundo Municipal de Saúde,,74367136959440,B2G,Prefeitura Municipal,2024-02-22
+65,Hospital São Progresso Serviços Hospitalares Ltda,Hospital São Progresso,64090974395339,B2B,Hospital Privado,2022-06-24
+66,Secretaria de Saúde de Fortaleza (CE),SMS Fortaleza,42104709521456,B2G,Secretaria de Saúde,2021-05-01
+67,Farmácia Popular Aurora Comércio de Medicamentos Ltda,Farmácia Popular Aurora,23285884247451,B2B,Rede de Farmácias,2023-08-04
+68,VitaMed Logística Mônica Distribuidora Farmacêutica S.A.,VitaMed Logística Mônica,71236851604817,B2B,Distribuidora,2021-03-03
+69,Hospital Regional Público de Cuiabá,HRP Cuiabá,54965137098593,B2G,Hospital Público,2021-06-07
+70,Farmácia Popular Sul Comércio de Medicamentos Ltda,Farmácia Popular Sul,17461200471138,B2B,Rede de Farmácias,2021-08-12
+71,Drogaria Mateus Comércio de Medicamentos Ltda,Drogaria Mateus,26758692617964,B2B,Rede de Farmácias,2022-11-03
+72,Secretaria de Saúde de Joinville (SC),,05377351585064,B2G,Secretaria de Saúde,2022-10-27
+73,Hospital Regional Público de Brasília,HRP Brasília,31713900532931,B2G,Hospital Público,2021-01-24
+74,Hospital São Lucas Serviços Hospitalares Ltda,Hospital São Lucas,83933529042284,B2B,Hospital Privado,2023-05-01
+75,Consórcio Intermunicipal de Saúde da Região de Recife,CIS-PE Recife,21020539502402,B2G,Consórcio Intermunicipal,2022-12-28
+76,Drogaria Progresso Comércio de Medicamentos Ltda,Drogaria Progresso,68117758917839,B2B,Rede de Farmácias,2023-05-07
+77,Instituto Médico Vanguarda Assistência Médica S/S,Instituto Médico Vanguarda,08470076617711,B2B,Clínica Médica,2026-08-01
+78,Farmácia Popular Clara Comércio de Medicamentos Ltda,Farmácia Popular Clara,59212499856984,B2B,Rede de Farmácias,2024-12-03
+79,Consórcio Intermunicipal de Saúde da Região de Salvador,CIS-BA Salvador,78961183673657,B2G,Consórcio Intermunicipal,2026-05-17
+80,Município de Campinas - Fundo Municipal de Saúde,,66156545271111,B2G,Prefeitura Municipal,2021-05-08
+81,Município de Caxias do Sul - Fundo Municipal de Saúde,,61528098851656,B2G,Prefeitura Municipal,2024-05-23
+82,Município de Belém - Fundo Municipal de Saúde,,04945198327315,B2G,Prefeitura Municipal,2022-06-28
+83,Hospital Regional Público de Ribeirão Preto,,85149368998094,B2G,Hospital Público,2021-04-03
+84,BioFarma Distribuição Progresso Distribuidora Farmacêutica S.A.,BioFarma Distribuição Progresso,02445502296120,B2B,Distribuidora,2022-08-03
+85,Centro Clínico Progresso Assistência Médica S/S,Centro Clínico Progresso,18366752545991,B2B,Clínica Médica,2025-10-13
+86,Instituto Médico Gabriel Assistência Médica S/S,Instituto Médico Gabriel,02290147679764,B2B,Clínica Médica,2026-03-22
+87,Clínica Integrada Plena Assistência Médica S/S,Clínica Integrada Plena,38156149784036,B2B,Clínica Médica,2022-02-26
+88,Município de Goiânia - Fundo Municipal de Saúde,FMS Goiânia,90034324451076,B2G,Prefeitura Municipal,2026-06-17
+89,Hospital São Progresso Serviços Hospitalares Ltda,Hospital São Progresso,22683885160607,B2B,Hospital Privado,2022-01-06
+90,Centro Hospitalar Vital Serviços Hospitalares Ltda,Centro Hospitalar Vital,15969664160529,B2B,Hospital Privado,2021-08-06
+91,Instituto Médico Moderna Assistência Médica S/S,Instituto Médico Moderna,75161369681645,B2B,Clínica Médica,2022-12-12
+92,Consórcio Intermunicipal de Saúde da Região de Salvador,CIS-BA Salvador,35218188355231,B2G,Consórcio Intermunicipal,2025-11-24
+93,Município de Rio de Janeiro - Fundo Municipal de Saúde,,24329212779979,B2G,Prefeitura Municipal,2024-12-26
+94,Secretaria de Saúde de Maringá (PR),SMS Maringá,95527177449058,B2G,Secretaria de Saúde,2022-08-05
+95,Hospital Regional Público de Goiânia,HRP Goiânia,14770054119986,B2G,Hospital Público,2024-09-19
+96,BioFarma Distribuição Esperança Distribuidora Farmacêutica S.A.,BioFarma Distribuição Esperança,79807935978207,B2B,Distribuidora,2021-11-11
+97,Centro Clínico Lucas Assistência Médica S/S,Centro Clínico Lucas,15182037788925,B2B,Clínica Médica,2023-08-26
+98,Secretaria de Saúde de Londrina (PR),,54665905151864,B2G,Secretaria de Saúde,2023-12-19
+99,Hospital Albert Prime Serviços Hospitalares Ltda,Hospital Albert Prime,49251925462914,B2B,Hospital Privado,2021-02-18
+100,Farmácias Bem-Estar Camilo Comércio de Medicamentos Ltda,Farmácias Bem-Estar Camilo,86528168505423,B2B,Rede de Farmácias,2023-09-18
+101,Hospital Santa Lucas Serviços Hospitalares Ltda,Hospital Santa Lucas,57332214188805,B2B,Hospital Privado,2021-05-20
+102,Secretaria de Saúde de Natal (RN),SMS Natal,92962229270653,B2G,Secretaria de Saúde,2025-10-15
+103,BioFarma Distribuição Helena Distribuidora Farmacêutica S.A.,BioFarma Distribuição Helena,79473834735977,B2B,Distribuidora,2022-03-12
+104,Farmácias Bem-Estar Saúde Comércio de Medicamentos Ltda,Farmácias Bem-Estar Saúde,46886239240758,B2B,Rede de Farmácias,2025-05-22
+105,Município de Campo Grande - Fundo Municipal de Saúde,FMS Campo Grande,18141247826137,B2G,Prefeitura Municipal,2022-01-07
+106,Clínica Integrada Moderna Assistência Médica S/S,Clínica Integrada Moderna,50606853615305,B2B,Clínica Médica,2023-09-04
+107,Drogarias Unidas Excelência Comércio de Medicamentos Ltda,Drogarias Unidas Excelência,15220472779010,B2B,Rede de Farmácias,2021-06-01
+108,Drogaria Helena Comércio de Medicamentos Ltda,Drogaria Helena,43289861434103,B2B,Rede de Farmácias,2021-09-19
+109,Hospital Albert Rafael Serviços Hospitalares Ltda,Hospital Albert Rafael,69711798089324,B2B,Hospital Privado,2022-05-10
+110,Policlínica Saúde Assistência Médica S/S,Policlínica Saúde,60953962185188,B2B,Clínica Médica,2024-03-08
+111,Secretaria de Saúde de Cuiabá (MT),SMS Cuiabá,88806706540515,B2G,Secretaria de Saúde,2025-01-22
+112,Drogarias Unidas Lucas Comércio de Medicamentos Ltda,Drogarias Unidas Lucas,31952058527722,B2B,Rede de Farmácias,2024-10-01
+113,Hospital Santa Plena Serviços Hospitalares Ltda,Hospital Santa Plena,17043030548687,B2B,Hospital Privado,2024-08-27
+114,Hospital Vida Gabriel Serviços Hospitalares Ltda,Hospital Vida Gabriel,40345054156676,B2B,Hospital Privado,2026-02-07
+115,Município de Belo Horizonte - Fundo Municipal de Saúde,,52775841616928,B2G,Prefeitura Municipal,2025-09-10
+116,HospFarma Lucas Distribuidora Farmacêutica S.A.,HospFarma Lucas,45115447962757,B2B,Distribuidora,2021-06-14
+117,Hospital Vida Rafael Serviços Hospitalares Ltda,Hospital Vida Rafael,05964016582029,B2B,Hospital Privado,2022-01-07
+118,Drogaria Vanguarda Comércio de Medicamentos Ltda,Drogaria Vanguarda,70213556909275,B2B,Rede de Farmácias,2023-04-29
+119,Farmácias Bem-Estar Saúde Comércio de Medicamentos Ltda,Farmácias Bem-Estar Saúde,57192856543102,B2B,Rede de Farmácias,2026-05-14
+120,Clínica Integrada União Assistência Médica S/S,Clínica Integrada União,78681447394731,B2B,Clínica Médica,2026-06-15
+121,Instituto Médico Aliança Assistência Médica S/S,Instituto Médico Aliança,21727155188442,B2B,Clínica Médica,2022-08-30
+122,Hospital Regional Público de Belém,HRP Belém,25831323705895,B2G,Hospital Público,2025-12-29
+123,Clínica Saúde Rafael Assistência Médica S/S,Clínica Saúde Rafael,78291146786691,B2B,Clínica Médica,2022-06-03
+124,Secretaria de Saúde de Rio de Janeiro (RJ),SMS Rio de Janeiro,25177852892268,B2G,Secretaria de Saúde,2026-08-08
+125,Município de Florianópolis - Fundo Municipal de Saúde,FMS Florianópolis,01824225358414,B2G,Prefeitura Municipal,2024-06-15
+126,Drogaria Aliança Comércio de Medicamentos Ltda,Drogaria Aliança,38424981829922,B2B,Rede de Farmácias,2025-12-30
+127,HospFarma Mateus Distribuidora Farmacêutica S.A.,HospFarma Mateus,99590010943969,B2B,Distribuidora,2024-06-15
+128,Centro Hospitalar Prime Serviços Hospitalares Ltda,Centro Hospitalar Prime,07844736471027,B2B,Hospital Privado,2024-10-05
+129,Hospital Regional Público de Belém,HRP Belém,67735925556258,B2G,Hospital Público,2024-05-29
+130,Município de Campo Grande - Fundo Municipal de Saúde,FMS Campo Grande,81537147321046,B2G,Prefeitura Municipal,2023-09-30
+131,Clínica Integrada Esperança Assistência Médica S/S,Clínica Integrada Esperança,96325953278774,B2B,Clínica Médica,2022-07-09
+132,Rede Farma Esperança Comércio de Medicamentos Ltda,Rede Farma Esperança,70168733950047,B2B,Rede de Farmácias,2024-07-19
+133,Clínica Integrada Helena Assistência Médica S/S,Clínica Integrada Helena,97480162456506,B2B,Clínica Médica,2022-04-12
+134,Município de Recife - Fundo Municipal de Saúde,,09835841687849,B2G,Prefeitura Municipal,2023-07-18
+135,Farmácia Popular Rafael Comércio de Medicamentos Ltda,Farmácia Popular Rafael,91216558523986,B2B,Rede de Farmácias,2023-04-22
+136,PharmaSul Moderna Distribuidora Farmacêutica S.A.,PharmaSul Moderna,80002578729825,B2B,Distribuidora,2023-02-24
+137,Clínica Saúde Helena Assistência Médica S/S,Clínica Saúde Helena,95269495888794,B2B,Clínica Médica,2023-07-22
+138,Rede Farma Aurora Comércio de Medicamentos Ltda,Rede Farma Aurora,70551694097499,B2B,Rede de Farmácias,2026-02-15
+139,Município de Florianópolis - Fundo Municipal de Saúde,FMS Florianópolis,30972896230913,B2G,Prefeitura Municipal,2022-11-23
+140,Hospital Albert União Serviços Hospitalares Ltda,Hospital Albert União,07562636897028,B2B,Hospital Privado,2022-03-19
+141,Hospital Regional Público de Joinville,,38578652785854,B2G,Hospital Público,2024-05-25
+142,Município de Rio de Janeiro - Fundo Municipal de Saúde,,97334843443757,B2G,Prefeitura Municipal,2026-01-18
+143,Secretaria de Saúde de Goiânia (GO),SMS Goiânia,58441986652404,B2G,Secretaria de Saúde,2026-07-03
+144,Município de Curitiba - Fundo Municipal de Saúde,,15747338484219,B2G,Prefeitura Municipal,2024-10-29
+145,Hospital Albert Progresso Serviços Hospitalares Ltda,Hospital Albert Progresso,93308330165712,B2B,Hospital Privado,2023-12-29
+146,Clínica Integrada Moderna Assistência Médica S/S,Clínica Integrada Moderna,08267734540193,B2B,Clínica Médica,2023-04-07
+147,Clínica Saúde Mateus Assistência Médica S/S,Clínica Saúde Mateus,80262067240049,B2B,Clínica Médica,2026-05-01
+148,Drogarias Unidas Esperança Comércio de Medicamentos Ltda,Drogarias Unidas Esperança,91547887287431,B2B,Rede de Farmácias,2023-05-23
+149,Clínica Integrada Gabriel Assistência Médica S/S,Clínica Integrada Gabriel,52742054932966,B2B,Clínica Médica,2023-08-26
+150,Farmácia Popular Excelência Comércio de Medicamentos Ltda,Farmácia Popular Excelência,85161227530463,B2B,Rede de Farmácias,2024-02-12
+151,Hospital Regional Público de Vitória,,74549904530174,B2G,Hospital Público,2023-10-29
+152,Clínica Saúde Saúde Assistência Médica S/S,Clínica Saúde Saúde,26841459332727,B2B,Clínica Médica,2021-08-18
+153,Hospital Albert Esperança Serviços Hospitalares Ltda,Hospital Albert Esperança,95687833918785,B2B,Hospital Privado,2025-05-11
+154,Policlínica Plena Assistência Médica S/S,Policlínica Plena,19108839822587,B2B,Clínica Médica,2026-07-07
+155,Drogaria Rafael Comércio de Medicamentos Ltda,Drogaria Rafael,13971870728679,B2B,Rede de Farmácias,2024-07-09
+156,HospFarma Mônica Distribuidora Farmacêutica S.A.,HospFarma Mônica,08740640391065,B2B,Distribuidora,2025-05-31
+157,Hospital Vida Rafael Serviços Hospitalares Ltda,Hospital Vida Rafael,18017046226567,B2B,Hospital Privado,2022-09-04
+158,Hospital Regional Público de Ribeirão Preto,HRP Ribeirão Preto,66182512868230,B2G,Hospital Público,2023-02-15
+159,Drogarias Unidas Saúde Comércio de Medicamentos Ltda,Drogarias Unidas Saúde,04786863375243,B2B,Rede de Farmácias,2025-06-17
+160,Município de João Pessoa - Fundo Municipal de Saúde,,10690331190790,B2G,Prefeitura Municipal,2021-07-06
+161,Hospital Santa Plena Serviços Hospitalares Ltda,Hospital Santa Plena,30673830284395,B2B,Hospital Privado,2025-11-09
+162,Hospital Regional Público de Uberlândia,HRP Uberlândia,99534283644089,B2G,Hospital Público,2022-09-12
+163,Hospital Santa Camilo Serviços Hospitalares Ltda,Hospital Santa Camilo,26870568566246,B2B,Hospital Privado,2022-08-30
+164,Município de Belém - Fundo Municipal de Saúde,,28733427086688,B2G,Prefeitura Municipal,2024-08-18
+165,Farmácias Bem-Estar Vanguarda Comércio de Medicamentos Ltda,Farmácias Bem-Estar Vanguarda,26343517518304,B2B,Rede de Farmácias,2021-08-16
+166,Hospital Albert Norte Serviços Hospitalares Ltda,Hospital Albert Norte,69901398373540,B2B,Hospital Privado,2022-09-24
+167,Drogaria Lucas Comércio de Medicamentos Ltda,Drogaria Lucas,33173936385467,B2B,Rede de Farmácias,2025-11-14
+168,HospFarma Helena Distribuidora Farmacêutica S.A.,HospFarma Helena,85445877175355,B2B,Distribuidora,2021-11-10
+169,BioFarma Distribuição Plena Distribuidora Farmacêutica S.A.,BioFarma Distribuição Plena,60932048996423,B2B,Distribuidora,2025-09-01
+170,Secretaria de Saúde de Belo Horizonte (MG),SMS Belo Horizonte,53693785477725,B2G,Secretaria de Saúde,2025-07-18
+171,Centro Clínico Camilo Assistência Médica S/S,Centro Clínico Camilo,22872808010062,B2B,Clínica Médica,2023-09-18
+172,Centro Hospitalar Prime Serviços Hospitalares Ltda,Centro Hospitalar Prime,31203875099770,B2B,Hospital Privado,2023-09-21
+173,Rede Farma Excelência Comércio de Medicamentos Ltda,Rede Farma Excelência,08860084840862,B2B,Rede de Farmácias,2024-07-17
+174,Hospital Regional Público de Uberlândia,HRP Uberlândia,11823398454615,B2G,Hospital Público,2024-11-09
+175,Drogarias Unidas Horizonte Comércio de Medicamentos Ltda,Drogarias Unidas Horizonte,67933410166687,B2B,Rede de Farmácias,2022-02-18
+176,Drogarias Unidas Esperança Comércio de Medicamentos Ltda,Drogarias Unidas Esperança,00217659180339,B2B,Rede de Farmácias,2022-05-10
+177,Secretaria de Saúde de Recife (PE),,74014890250392,B2G,Secretaria de Saúde,2025-12-14
+178,Secretaria de Saúde de Vitória (ES),,61429396856218,B2G,Secretaria de Saúde,2025-09-24
+179,Consórcio Intermunicipal de Saúde da Região de Salvador,CIS-BA Salvador,50163159996504,B2G,Consórcio Intermunicipal,2022-09-11
+180,Drogarias Unidas Camilo Comércio de Medicamentos Ltda,Drogarias Unidas Camilo,77358662961943,B2B,Rede de Farmácias,2025-12-17
+181,Hospital Santa Sul Serviços Hospitalares Ltda,Hospital Santa Sul,11426265511047,B2B,Hospital Privado,2022-05-23
+182,Rede Farma Sul Comércio de Medicamentos Ltda,Rede Farma Sul,54121267888610,B2B,Rede de Farmácias,2023-02-28
+183,VitaMed Logística Norte Distribuidora Farmacêutica S.A.,VitaMed Logística Norte,15819956046618,B2B,Distribuidora,2025-10-01
+184,Município de Florianópolis - Fundo Municipal de Saúde,,39826224447212,B2G,Prefeitura Municipal,2022-05-11
+185,Município de Uberlândia - Fundo Municipal de Saúde,,64647154379937,B2G,Prefeitura Municipal,2021-01-09
+186,VitaMed Logística Esperança Distribuidora Farmacêutica S.A.,VitaMed Logística Esperança,12406596575692,B2B,Distribuidora,2021-07-07
+187,Clínica Integrada União Assistência Médica S/S,Clínica Integrada União,45937526547935,B2B,Clínica Médica,2024-08-05
+188,Rede Farma Rafael Comércio de Medicamentos Ltda,Rede Farma Rafael,64651939828073,B2B,Rede de Farmácias,2021-08-30
+189,Município de Florianópolis - Fundo Municipal de Saúde,FMS Florianópolis,74167243426617,B2G,Prefeitura Municipal,2021-08-01
+190,Município de Salvador - Fundo Municipal de Saúde,FMS Salvador,97968868058911,B2G,Prefeitura Municipal,2022-02-20
+191,Hospital Regional Público de Uberlândia,HRP Uberlândia,35290965610143,B2G,Hospital Público,2024-01-25
+192,Secretaria de Saúde de Belém (PA),SMS Belém,88899375679825,B2G,Secretaria de Saúde,2022-07-27
+193,Policlínica Prime Assistência Médica S/S,Policlínica Prime,07146112545738,B2B,Clínica Médica,2022-12-12
+194,Município de Belo Horizonte - Fundo Municipal de Saúde,,75717751401051,B2G,Prefeitura Municipal,2021-02-08
+195,Hospital Vida Progresso Serviços Hospitalares Ltda,Hospital Vida Progresso,23828258673622,B2B,Hospital Privado,2025-06-11
+196,Secretaria de Saúde de Curitiba (PR),SMS Curitiba,66093796603341,B2G,Secretaria de Saúde,2023-11-02
+197,Município de Palmas - Fundo Municipal de Saúde,FMS Palmas,91825537147859,B2G,Prefeitura Municipal,2023-07-09
+198,Rede Farma Aliança Comércio de Medicamentos Ltda,Rede Farma Aliança,69691557924991,B2B,Rede de Farmácias,2024-10-27
+199,Hospital Regional Público de Londrina,HRP Londrina,25134125286692,B2G,Hospital Público,2024-05-19
+200,Município de Curitiba - Fundo Municipal de Saúde,FMS Curitiba,96627828274225,B2G,Prefeitura Municipal,2026-02-01
+201,Centro Hospitalar Norte Serviços Hospitalares Ltda,Centro Hospitalar Norte,79050723688767,B2B,Hospital Privado,2021-09-05
+202,Hospital Regional Público de Londrina,HRP Londrina,67721903404384,B2G,Hospital Público,2023-08-31
+203,Clínica Integrada Excelência Assistência Médica S/S,Clínica Integrada Excelência,27978819148580,B2B,Clínica Médica,2021-06-22
+204,Hospital Albert Camilo Serviços Hospitalares Ltda,Hospital Albert Camilo,78361340745171,B2B,Hospital Privado,2022-04-17
+205,Hospital São Prime Serviços Hospitalares Ltda,Hospital São Prime,33959629233095,B2B,Hospital Privado,2022-02-19
+206,BioFarma Distribuição Gabriel Distribuidora Farmacêutica S.A.,BioFarma Distribuição Gabriel,84982544948126,B2B,Distribuidora,2023-02-14
+207,Drogarias Unidas União Comércio de Medicamentos Ltda,Drogarias Unidas União,04223253672946,B2B,Rede de Farmácias,2026-06-03
+208,BioFarma Distribuição Esperança Distribuidora Farmacêutica S.A.,BioFarma Distribuição Esperança,67116845775901,B2B,Distribuidora,2022-10-06
+209,Policlínica Clara Assistência Médica S/S,Policlínica Clara,75186363745458,B2B,Clínica Médica,2026-07-31
+210,Clínica Saúde Camilo Assistência Médica S/S,Clínica Saúde Camilo,92975001701277,B2B,Clínica Médica,2021-06-06
+211,Centro Clínico Progresso Assistência Médica S/S,Centro Clínico Progresso,06324241541520,B2B,Clínica Médica,2023-05-10
+212,Hospital Regional Público de Ribeirão Preto,HRP Ribeirão Preto,64361103712938,B2G,Hospital Público,2021-02-09
+213,Consórcio Intermunicipal de Saúde da Região de Sorocaba,CIS-SP Sorocaba,70051627136111,B2G,Consórcio Intermunicipal,2025-05-21
+214,Centro Hospitalar União Serviços Hospitalares Ltda,Centro Hospitalar União,55426221890927,B2B,Hospital Privado,2022-12-29
+215,VitaMed Logística Prime Distribuidora Farmacêutica S.A.,VitaMed Logística Prime,53269731121965,B2B,Distribuidora,2024-08-31
+216,Centro Hospitalar Horizonte Serviços Hospitalares Ltda,Centro Hospitalar Horizonte,65234138999404,B2B,Hospital Privado,2026-04-29
+217,Drogarias Unidas Vital Comércio de Medicamentos Ltda,Drogarias Unidas Vital,38983640376137,B2B,Rede de Farmácias,2024-03-25
+218,Município de São Paulo - Fundo Municipal de Saúde,FMS São Paulo,91805526965827,B2G,Prefeitura Municipal,2022-10-09
+219,Policlínica Camilo Assistência Médica S/S,Policlínica Camilo,10910430068486,B2B,Clínica Médica,2026-03-07
+220,Clínica Saúde Rafael Assistência Médica S/S,Clínica Saúde Rafael,66188924141832,B2B,Clínica Médica,2022-07-29
+221,Clínica Integrada Excelência Assistência Médica S/S,Clínica Integrada Excelência,85691463031617,B2B,Clínica Médica,2023-06-05
+222,Município de Salvador - Fundo Municipal de Saúde,FMS Salvador,99042102027588,B2G,Prefeitura Municipal,2021-09-16
+223,Hospital Albert Excelência Serviços Hospitalares Ltda,Hospital Albert Excelência,42524105648149,B2B,Hospital Privado,2024-08-17
+224,MedLog Distribuidora Saúde Distribuidora Farmacêutica S.A.,MedLog Distribuidora Saúde,17785079252419,B2B,Distribuidora,2026-08-09
+225,Município de Florianópolis - Fundo Municipal de Saúde,,13800030756220,B2G,Prefeitura Municipal,2024-06-19
+226,Secretaria de Saúde de Cuiabá (MT),,86353654195180,B2G,Secretaria de Saúde,2025-12-23
+227,Município de Vitória - Fundo Municipal de Saúde,FMS Vitória,23806174451870,B2G,Prefeitura Municipal,2024-08-10
+228,Rede Farma Horizonte Comércio de Medicamentos Ltda,Rede Farma Horizonte,53494937597383,B2B,Rede de Farmácias,2022-12-24
+229,Secretaria de Saúde de Niterói (RJ),SMS Niterói,20603850506413,B2G,Secretaria de Saúde,2021-12-07
+230,Secretaria de Saúde de Curitiba (PR),SMS Curitiba,83670241038657,B2G,Secretaria de Saúde,2021-02-22
+231,Hospital Albert Esperança Serviços Hospitalares Ltda,Hospital Albert Esperança,19182619906234,B2B,Hospital Privado,2022-10-28
+232,Centro Hospitalar Progresso Serviços Hospitalares Ltda,Centro Hospitalar Progresso,45655743132912,B2B,Hospital Privado,2022-08-27
+233,Secretaria de Saúde de Goiânia (GO),SMS Goiânia,12775618537474,B2G,Secretaria de Saúde,2024-06-15
+234,Município de Fortaleza - Fundo Municipal de Saúde,,11249035213568,B2G,Prefeitura Municipal,2025-11-01
+235,Secretaria de Saúde de Belo Horizonte (MG),,04420678831712,B2G,Secretaria de Saúde,2022-03-24
+236,Drogaria Helena Comércio de Medicamentos Ltda,Drogaria Helena,10032365199410,B2B,Rede de Farmácias,2021-01-30
+237,Drogaria Sul Comércio de Medicamentos Ltda,Drogaria Sul,13721510702966,B2B,Rede de Farmácias,2024-09-14
+238,Farmácia Popular Vanguarda Comércio de Medicamentos Ltda,Farmácia Popular Vanguarda,70662532447209,B2B,Rede de Farmácias,2024-08-26
+239,Hospital Albert Helena Serviços Hospitalares Ltda,Hospital Albert Helena,99347687014626,B2B,Hospital Privado,2026-03-28
+240,Drogarias Unidas Aurora Comércio de Medicamentos Ltda,Drogarias Unidas Aurora,38380657875985,B2B,Rede de Farmácias,2023-06-22
+241,Drogaria Progresso Comércio de Medicamentos Ltda,Drogaria Progresso,64205930407859,B2B,Rede de Farmácias,2023-02-10
+242,Hospital Regional Público de João Pessoa,HRP João Pessoa,32133480396522,B2G,Hospital Público,2022-06-02
+243,Hospital Regional Público de João Pessoa,,39559059929378,B2G,Hospital Público,2021-05-21
+244,VitaMed Logística Prime Distribuidora Farmacêutica S.A.,VitaMed Logística Prime,42701039308705,B2B,Distribuidora,2026-04-24
+245,Hospital Regional Público de Manaus,,93252500292185,B2G,Hospital Público,2024-05-30
+246,Consórcio Intermunicipal de Saúde da Região de Salvador,CIS-BA Salvador,15691545226752,B2G,Consórcio Intermunicipal,2022-11-21
+247,Centro Clínico Rafael Assistência Médica S/S,Centro Clínico Rafael,89539264422096,B2B,Clínica Médica,2026-06-25
+248,Município de Vitória - Fundo Municipal de Saúde,FMS Vitória,90295939172513,B2G,Prefeitura Municipal,2023-07-11
+249,Hospital Regional Público de Curitiba,HRP Curitiba,55215704331541,B2G,Hospital Público,2025-06-01
+250,Hospital Vida Lucas Serviços Hospitalares Ltda,Hospital Vida Lucas,00676267658617,B2B,Hospital Privado,2022-10-23
+251,Município de Santos - Fundo Municipal de Saúde,,93271040541152,B2G,Prefeitura Municipal,2026-09-23
+252,Clínica Integrada Esperança Assistência Médica S/S,Clínica Integrada Esperança,62181599706296,B2B,Clínica Médica,2022-10-31
+253,Hospital Santa Moderna Serviços Hospitalares Ltda,Hospital Santa Moderna,20153368844431,B2B,Hospital Privado,2023-10-11
+254,Município de Campinas - Fundo Municipal de Saúde,FMS Campinas,06987205061497,B2G,Prefeitura Municipal,2021-02-10
+255,Hospital Regional Público de Manaus,HRP Manaus,31032417146774,B2G,Hospital Público,2024-03-01
+256,Hospital Vida Sul Serviços Hospitalares Ltda,Hospital Vida Sul,18625652704774,B2B,Hospital Privado,2026-02-19
+257,Drogarias Unidas Clara Comércio de Medicamentos Ltda,Drogarias Unidas Clara,34902115869380,B2B,Rede de Farmácias,2024-03-16
+258,Farmácias Bem-Estar Vital Comércio de Medicamentos Ltda,Farmácias Bem-Estar Vital,68687937416089,B2B,Rede de Farmácias,2025-02-12
+259,HospFarma União Distribuidora Farmacêutica S.A.,HospFarma União,89921722332061,B2B,Distribuidora,2021-05-26
+260,Centro Hospitalar Gabriel Serviços Hospitalares Ltda,Centro Hospitalar Gabriel,63294511686854,B2B,Hospital Privado,2023-03-21
+261,Hospital Albert Aurora Serviços Hospitalares Ltda,Hospital Albert Aurora,87099861622999,B2B,Hospital Privado,2024-01-09
+262,Município de Uberlândia - Fundo Municipal de Saúde,,11914856467997,B2G,Prefeitura Municipal,2023-12-25
+263,Hospital Vida Norte Serviços Hospitalares Ltda,Hospital Vida Norte,02462996065307,B2B,Hospital Privado,2023-08-27
+264,Hospital São Prime Serviços Hospitalares Ltda,Hospital São Prime,45054447132475,B2B,Hospital Privado,2022-09-02
+265,Hospital Albert União Serviços Hospitalares Ltda,Hospital Albert União,46913736785082,B2B,Hospital Privado,2023-08-06
+266,Município de Porto Alegre - Fundo Municipal de Saúde,FMS Porto Alegre,14862890233030,B2G,Prefeitura Municipal,2021-06-17
+267,Farmácia Popular Plena Comércio de Medicamentos Ltda,Farmácia Popular Plena,70534578610357,B2B,Rede de Farmácias,2021-02-25
+268,Hospital Albert Helena Serviços Hospitalares Ltda,Hospital Albert Helena,97279855241406,B2B,Hospital Privado,2023-02-20
+269,HospFarma Vital Distribuidora Farmacêutica S.A.,HospFarma Vital,02933334680072,B2B,Distribuidora,2023-11-01
+270,Município de Manaus - Fundo Municipal de Saúde,FMS Manaus,29034944665743,B2G,Prefeitura Municipal,2021-11-04
+271,Instituto Médico Horizonte Assistência Médica S/S,Instituto Médico Horizonte,74896910858994,B2B,Clínica Médica,2023-11-27
+272,Secretaria de Saúde de Palmas (TO),,41715454443283,B2G,Secretaria de Saúde,2023-12-18
+273,Policlínica Mateus Assistência Médica S/S,Policlínica Mateus,09652074466609,B2B,Clínica Médica,2025-11-13
+274,Centro Hospitalar Gabriel Serviços Hospitalares Ltda,Centro Hospitalar Gabriel,93538758428241,B2B,Hospital Privado,2025-07-07
+275,Hospital Regional Público de Caxias do Sul,HRP Caxias do Sul,72482513534655,B2G,Hospital Público,2022-07-25
+276,Hospital Albert Gabriel Serviços Hospitalares Ltda,Hospital Albert Gabriel,49471709991738,B2B,Hospital Privado,2024-04-30
+277,Hospital Regional Público de Belém,HRP Belém,16846022356972,B2G,Hospital Público,2022-04-06
+278,Drogarias Unidas Gabriel Comércio de Medicamentos Ltda,Drogarias Unidas Gabriel,52175250074329,B2B,Rede de Farmácias,2024-10-03
+279,BioFarma Distribuição Gabriel Distribuidora Farmacêutica S.A.,BioFarma Distribuição Gabriel,27129666676008,B2B,Distribuidora,2025-10-17
+280,Centro Clínico União Assistência Médica S/S,Centro Clínico União,35058300335421,B2B,Clínica Médica,2023-10-05
+281,Consórcio Intermunicipal de Saúde da Região de Florianópolis,CIS-SC Florianópolis,68942104478985,B2G,Consórcio Intermunicipal,2021-09-02
+282,Município de Recife - Fundo Municipal de Saúde,,62575326033230,B2G,Prefeitura Municipal,2022-08-10
+283,Rede Farma União Comércio de Medicamentos Ltda,Rede Farma União,98215064890901,B2B,Rede de Farmácias,2022-07-28
+284,Drogarias Unidas Moderna Comércio de Medicamentos Ltda,Drogarias Unidas Moderna,00167618472304,B2B,Rede de Farmácias,2025-10-02
+285,Município de Rio de Janeiro - Fundo Municipal de Saúde,FMS Rio de Janeiro,61849926189141,B2G,Prefeitura Municipal,2025-04-08
+286,Hospital Regional Público de Ribeirão Preto,HRP Ribeirão Preto,17393483564208,B2G,Hospital Público,2023-02-08
+287,Consórcio Intermunicipal de Saúde da Região de Natal,CIS-RN Natal,73753001197218,B2G,Consórcio Intermunicipal,2024-03-02
+288,Hospital São Aurora Serviços Hospitalares Ltda,Hospital São Aurora,11437447012045,B2B,Hospital Privado,2021-06-03
+289,Hospital Albert Mônica Serviços Hospitalares Ltda,Hospital Albert Mônica,56110022557941,B2B,Hospital Privado,2025-10-31
+290,Hospital Vida Progresso Serviços Hospitalares Ltda,Hospital Vida Progresso,55216674676212,B2B,Hospital Privado,2024-04-25
+291,Município de Sorocaba - Fundo Municipal de Saúde,,02169797296590,B2G,Prefeitura Municipal,2025-03-11
+292,Hospital Albert Aurora Serviços Hospitalares Ltda,Hospital Albert Aurora,27716701450899,B2B,Hospital Privado,2021-10-26
+293,Hospital Vida Vanguarda Serviços Hospitalares Ltda,Hospital Vida Vanguarda,35889163756289,B2B,Hospital Privado,2024-09-08
+294,Hospital Vida Norte Serviços Hospitalares Ltda,Hospital Vida Norte,00287721753540,B2B,Hospital Privado,2025-04-07
+295,Município de Sorocaba - Fundo Municipal de Saúde,,83866317797177,B2G,Prefeitura Municipal,2024-05-01
+296,Secretaria de Saúde de Joinville (SC),,51701660880199,B2G,Secretaria de Saúde,2026-08-08
+297,Drogaria Saúde Comércio de Medicamentos Ltda,Drogaria Saúde,48837550375899,B2B,Rede de Farmácias,2026-08-19
+298,Policlínica Horizonte Assistência Médica S/S,Policlínica Horizonte,75711305548851,B2B,Clínica Médica,2022-10-29
+299,Hospital Regional Público de Brasília,HRP Brasília,02726149331637,B2G,Hospital Público,2022-02-13
+300,Policlínica Aurora Assistência Médica S/S,Policlínica Aurora,35160917798270,B2B,Clínica Médica,2023-12-20
